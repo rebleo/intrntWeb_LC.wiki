@@ -10,11 +10,6 @@
 * If you have one - find your Storm Server password.
 * Download a txt editor like [Atom](https://atom.io/) or [Sublime](https://www.sublimetext.com/). Make sure you have it installed on your machine before class tomorrow
 
-###### Student Work:
-* Jack
-* Alex
-* etc
-
 ***
 
 ##### Class 2 - Thursday January 17
