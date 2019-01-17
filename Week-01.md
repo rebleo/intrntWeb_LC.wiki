@@ -13,7 +13,15 @@
 ***
 ##### Resources:
 * [MDN Intro to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
-* [MDN HMTL + Medial Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
+* Inputs:
+  * [Form Tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
+  * [Text Input](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input)
+  * [Checkbox](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox)
+  * [Select](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/select)
+  * [Radio Buttons](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/radio)
+  * [Menu List](https://developer.mozilla.org/en-US/docs/Mozilla/Tech/XUL/menulist)
+  * [Option](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/option)
+  * [HMTL + Medial Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
 * [HTML 5 Cheat Sheet](https://websitesetup.org/html5-cheat-sheet/)
 * [Lynda - HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
 ***
