@@ -15,8 +15,8 @@
 ##### Class 2 - Thursday January 17
 
 ###### Assignment:
-For Monday:
-* Read: [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
-* Read: [Long Live The Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf)
-For Thursday:
-* Create a webpage using HTML ...
+* For Monday:
+  * Read: [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
+  * Read: [Long Live The Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf)
+* For Thursday:
+  * Create a webpage using HTML ...
