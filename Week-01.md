@@ -13,6 +13,7 @@
 ***
 ##### Resources:
 * [MDN Intro to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
+* [<div>: Content Division Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div)
 * HTML Inputs:
   * [Form Tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
   * [Text Input](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input)
