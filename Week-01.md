@@ -11,7 +11,10 @@
 * Download a txt editor like [Atom](https://atom.io/) or [Sublime](https://www.sublimetext.com/). Make sure you have it installed on your machine before class Thursday
 
 ***
-
+##### Resources:
+* [MDN Intro to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
+* [MDN HMTL + Medial Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
+***
 ##### Class 2 - Thursday January 17
 ###### In Class:
 * 
