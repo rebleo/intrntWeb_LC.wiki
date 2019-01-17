@@ -3,7 +3,6 @@
 * Intro to Course, Class Participants & Instructor   
 * What is the WWW
 * GitHub, Markdown + the Class Wiki
-* Workflow + Directory (File Path) Organization: Text Editor, Running a Local Server HTTP server + the Browser
 
 ###### Assignment:
 * Create a GitHub account and sign up for the [GitHub Student Developer Pack](https://education.github.com/pack). Email me your username before Thursday + be sure to respond to my invitation to collaborate. 
@@ -29,7 +28,10 @@
 ***
 ##### Class 2 - Thursday January 17
 ###### In Class:
-* 
+* Intro Review: What is the Web?
+* HTML Lecture
+* Workflow + Directory (File Path) Organization: Text Editor, Running a Local Server HTTP server + the Browser
+
 ###### Assignment:
 * For Monday:
   * Read: [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
