@@ -31,7 +31,7 @@
 ###### In Class:
 * Intro Review: What is the Web?
 * HTML Lecture
-* Workflow + Directory (File Path) Organization: Text Editor, Running a Local Server HTTP server + the Browser
+* Demo: WebDev Workflow: Directory (File Path) Organization, Text Editor, Running a Local Server HTTP server + the Browser
 
 ###### Assignment:
 * For Monday:
