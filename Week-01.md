@@ -6,10 +6,17 @@
 * Workflow + Directory (File Path) Organization: Text Editor, Running a Local Server HTTP server + the Browser
 
 ###### Assignment:
-* Create a GitHub account and sign up for the [GitHub Student Developer Pack](https://education.github.com/pack). Email me your username before 2pm tomorrow + be sure to respond to my invitation to collaborate. 
+* Create a GitHub account and sign up for the [GitHub Student Developer Pack](https://education.github.com/pack). Email me your username before Thursday + be sure to respond to my invitation to collaborate. 
 * If you have one - find your Storm Server password.
-* Download a txt editor like [Atom](https://atom.io/) or [Sublime](https://www.sublimetext.com/). Make sure you have it installed on your machine before class tomorrow
+* Download a txt editor like [Atom](https://atom.io/) or [Sublime](https://www.sublimetext.com/). Make sure you have it installed on your machine before class Thursday
 
 ***
 
 ##### Class 2 - Thursday January 17
+
+###### Assignment:
+For Monday:
+* Read: [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
+* Read: [Long Live The Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf)
+For Thursday:
+* Create a webpage using HTML ...
