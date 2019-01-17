@@ -38,4 +38,4 @@
   * Read: [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
   * Read: [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf) - Tim Berners Lee, 2010
 * For Thursday:
-  * Create a webpage using HTML...
+  * Write a 1-3 paragraph response to one of the readings and create a basic webpage to host your writing. Use headers, paragraphs, lists, user inputs + media elements that either illustrate your points or somehow make sense in the context of your writing / the reading. You can include some CSS styling - but try to use as many HTML elements as you can to learn how they operate.
