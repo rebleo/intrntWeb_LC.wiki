@@ -14,6 +14,7 @@
 ##### Resources:
 * [MDN Intro to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
 * [MDN HMTL + Medial Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
+* [Lynda - HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
 ***
 ##### Class 2 - Thursday January 17
 ###### In Class:
