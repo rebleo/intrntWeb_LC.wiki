@@ -1,10 +1,13 @@
-##### Class 3 - Monday January 21
-###### In Class:
+##### Monday January 21
+No class - MLK Day. 
 
 ***
 
-##### Class 4 - Thursday January 24
+##### Class 3 - Thursday January 24
 ###### In Class:
+
+###### Student Work:
+
 ###### Assignment:
 * For Monday:
   * Read: [Evolution of The Web](http://evolutionofweb.appspot.com/)
