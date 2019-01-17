@@ -12,6 +12,7 @@
 ***
 ##### Resources:
 * [MDN Intro to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
+* [What is a URL?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_URL)
 * [div: Content Division Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div)
 * HTML Inputs:
   * [Form Tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
