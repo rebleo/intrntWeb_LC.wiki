@@ -32,7 +32,7 @@
 * Intro Review: What is the Web?
 * HTML Lecture
 * Demo: WebDev Workflow: Directory (File Path) Organization, Text Editor, Running a Local HTTP server + the Browser
-** [Class Notes](https://github.com/rebleo/intrntWeb_LC/blob/master/week01/week1.pdf)
+* [Class Notes](https://github.com/rebleo/intrntWeb_LC/blob/master/week01/week1.pdf)
 ###### Assignment:
 * For Thursday:
   * Read: [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
