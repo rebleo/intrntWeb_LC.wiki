@@ -2,6 +2,8 @@
 No class - MLK Day. 
 
 ***
+##### Resources:
+* [Dive into HTML 5](http://diveinto.html5doctor.com/) - Mark Pilgrim
 
 ##### Class 3 - Thursday January 24
 ###### In Class:
