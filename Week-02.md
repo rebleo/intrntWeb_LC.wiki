@@ -10,7 +10,7 @@ No class - MLK Day.
 ###### In Class:
 * Review HW
 * Review WebDev Workflow
-* Review SFTP
+* Publishing yr Page Storm Server and SSH + SFTP
 * CSS
 
 ###### Student Work:
