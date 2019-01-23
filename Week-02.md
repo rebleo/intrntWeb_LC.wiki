@@ -9,11 +9,9 @@ No class - MLK Day.
 ###### In Class:
 
 ###### Student Work:
-Tyler Priestap: http://storm.cis.fordham.edu/~tpriestap/Assignments/Jan24/
-
-Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/
-
-Chase Cowley: http://storm.cis.fordham.edu/~cowley/InternetWeb/week01/index.html
+* Tyler Priestap: http://storm.cis.fordham.edu/~tpriestap/Assignments/Jan24/
+* Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/
+* Chase Cowley: http://storm.cis.fordham.edu/~cowley/InternetWeb/week01/index.html
 
 ###### Assignment:
 * For Monday:
