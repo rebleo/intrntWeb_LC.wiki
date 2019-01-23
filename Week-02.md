@@ -5,11 +5,13 @@ No class - MLK Day.
 ##### Resources:
 * [Dive into HTML 5](http://diveinto.html5doctor.com/) - Mark Pilgrim
 
+***
 ##### Class 3 - Thursday January 24
 ###### In Class:
 * Review HW
 * Review WebDev Workflow
 * Review SFTP
+* CSS
 
 ###### Student Work:
 * Tyler Priestap: http://storm.cis.fordham.edu/~tpriestap/Assignments/Jan24/
