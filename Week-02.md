@@ -7,6 +7,9 @@ No class - MLK Day.
 
 ##### Class 3 - Thursday January 24
 ###### In Class:
+* Review HW
+* Review WebDev Workflow
+* Review SFTP
 
 ###### Student Work:
 * Tyler Priestap: http://storm.cis.fordham.edu/~tpriestap/Assignments/Jan24/
