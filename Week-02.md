@@ -16,5 +16,3 @@ No class - MLK Day.
 ###### Assignment:
 * For Monday:
   * Read: [Evolution of The Web](http://evolutionofweb.appspot.com/)
-* For Thursday:
-  * Create a ...
