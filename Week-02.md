@@ -11,7 +11,7 @@ No class - MLK Day.
 * Review HW
 * Review WebDev Workflow
 * Publishing yr Page Storm Server and SSH + SFTP
-* CSS
+* Intro to CSS
 
 ###### Student Work:
 * Tyler Priestap: http://storm.cis.fordham.edu/~tpriestap/Assignments/Jan24/
