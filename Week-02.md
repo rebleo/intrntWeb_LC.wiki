@@ -7,6 +7,7 @@ No class - MLK Day.
 ###### In Class:
 
 ###### Student Work:
+Tyler Priestap: http://storm.cis.fordham.edu/~tpriestap/Assignments/Jan24/
 
 ###### Assignment:
 * For Monday:
