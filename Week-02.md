@@ -8,6 +8,7 @@ No class - MLK Day.
 
 ###### Student Work:
 Tyler Priestap: http://storm.cis.fordham.edu/~tpriestap/Assignments/Jan24/
+
 Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/
 
 ###### Assignment:
