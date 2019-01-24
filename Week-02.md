@@ -43,6 +43,7 @@ No class - MLK Day.
 * Alexander Etimos: http://storm.cis.fordham.edu/~etimos/week-01/
 * John Hensley: http://storm.cis.fordham.edu/~jhensley1/homework/homework1/
 * Michael Keenan: http://storm.cis.fordham.edu/~mkeenan17/IWP/Week01/
+* Elizabeth Messina: http://storm.cis.fordham.edu/~emessina/week01/
 
 ###### Assignment:
 * For Monday:
