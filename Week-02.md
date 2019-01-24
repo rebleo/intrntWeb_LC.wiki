@@ -41,6 +41,7 @@ No class - MLK Day.
 * Shormie Faruque: https://storm.cis.fordham.edu/~sfaruque/week01/
 * Lanqing(Daisy) Yang: http://storm.cis.fordham.edu/~lyang89/webProject/week1/
 * Alexander Etimos: http://storm.cis.fordham.edu/~etimos/week-01/
+* John Hensley: http://storm.cis.fordham.edu/~jhensley1/homework/homework1/
 
 ###### Assignment:
 * For Monday:
