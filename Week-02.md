@@ -13,6 +13,7 @@ No class - MLK Day.
   * [Dive into HTML 5](http://diveinto.html5doctor.com/) - Mark Pilgrim (extensive text on history, hows + whys of HTML 5)
   * [MDN HTML Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
   * [Custom HTML Elements](https://html.spec.whatwg.org/multipage/custom-elements.html#custom-elements)
+  
 
 
 ***
@@ -31,6 +32,7 @@ No class - MLK Day.
 * Oscar Banh: http://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Assignments/Jan24/Jan24.html
 * Alexis Kim: http://storm.cis.fordham.edu/~akim64/Assignments/
 * Shormie Faruque: https://storm.cis.fordham.edu/~sfaruque/week01/
+* Lanqing(Daisy) Yang: http://storm.cis.fordham.edu/~lyang89/webProject/week1/
 
 ###### Assignment:
 * For Monday:
