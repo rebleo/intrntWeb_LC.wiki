@@ -38,7 +38,7 @@ No class - MLK Day.
 * For Monday:
   * Read: [Evolution of The Web](http://evolutionofweb.appspot.com/)
 * For Thursday:
-  * part 1: Locally - create a new directory, copy your current HTML code + paste it into a new a new HTML file. Add CSS styling to your webpage. *Bonus - write your CSS is in an external style sheet (ie: style.css) linked from the <head> in your HTML.
+  * part 1: Locally - create a new directory, copy your current HTML code + paste it into a new a new HTML file. Add CSS styling to your webpage. *Bonus - write your CSS is in an external style sheet (ie: style.css) linked from your HTML.
   * part 2: Create a main web page on your storm server for this class. It does not have to be involved nor does it have to be at the root URL (ie: storm.cis.fordham.edu/~myUsername). It can be a subdirectory if you like (ie: storm.cis.fordham.edu/~myUsername/intrntWebSpring2019). Make sure **assignment 1** is linked from this main page so I can see that you completed it. From part 1, copy your current html code and create a new html file in a new directory with a different file path (URL). When you are done prototyping locally - upload these files to your storm server + be sure to create a link from your class page (ie: storm.cis.fordham.edu/~myUsername/intrntWebSpring2019/week02). Be sure to post a link to [your class page with your name here](https://github.com/rebleo/intrntWeb_RH/wiki) + a [link to week02 hw here](https://github.com/rebleo/intrntWeb_RH/wiki/Week-03#intro-to-css-hw).
 
  
