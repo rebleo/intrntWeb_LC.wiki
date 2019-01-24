@@ -18,7 +18,7 @@
 * Nina
 * Michael
 * Alexis
-* Elizabeth
+* Elizabeth - [Liz's Files](http://storm.cis.fordham.edu/~emessina/all/)
 * Steven
 * Tyler
 * Nevien
