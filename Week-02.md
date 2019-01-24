@@ -3,9 +3,9 @@ No class - MLK Day.
 
 ***
 ##### Resources:
-* HTML
-  * [Dive into HTML 5](http://diveinto.html5doctor.com/) - Mark Pilgrim (extensive text on history, hows + whys of HTML 5)
-  * [Absolute vs. Relative File Paths](https://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/)
+* [Dive into HTML 5](http://diveinto.html5doctor.com/) - Mark Pilgrim (extensive text on history, hows + whys of HTML 5)
+* [Absolute vs. Relative File Paths](https://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/)
+* [Navigating File Paths w/ Unix](https://swcarpentry.github.io/shell-novice/02-filedir/)
 
 ***
 ##### Class 3 - Thursday January 24
