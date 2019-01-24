@@ -20,8 +20,8 @@ No class - MLK Day.
 ##### Class 3 - Thursday January 24
 ###### In Class:
 * Review HW
-* Review WebDev Workflow
-* Publishing yr Page Storm Server and SSH + SFTP
+* Prototyping: WebDev Workflow
+* Publishing: yr Storm Server, SSH or SFTP
 * Intro to CSS
 
 ###### Student Work:
