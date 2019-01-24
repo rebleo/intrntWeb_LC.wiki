@@ -28,4 +28,4 @@
 * jack(Guangning)
 * Daisy (Lanqing)
 * Yihan
-* Jia Rui
+* Jia Rui - [Jia's Simple Site](https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/)
