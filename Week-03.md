@@ -6,12 +6,11 @@
 
 ###### Resources:
 *
-###### Homework:
-
 
 ***
 
 ##### Class 5 - Thursday January 31
 ###### In Class:
-###### Resources:
+###### Intro to CSS HW:
+* [Rebecca](http://storm.cis.fordham.edu/~rleopold/week03/)
 ###### Homework:
