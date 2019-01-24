@@ -33,7 +33,7 @@ No class - MLK Day.
 * thanks!
 ###### Student Work:
 * Tyler Priestap: http://storm.cis.fordham.edu/~tpriestap/Assignments/Jan24/
-* Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/
+* Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/Week1/
 * Chase Cowley: http://storm.cis.fordham.edu/~cowley/InternetWeb/week01/index.html
 * Ben Vecchio: http://storm.cis.fordham.edu/~bvecchio1/week01/
 * Oscar Banh: http://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Assignments/Jan24/Jan24.html
