@@ -1,4 +1,3 @@
-Welcome to the intrntWeb_LC wiki!
 * Professor Leopold - [Rebecca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
 * Justin
 * Saad
