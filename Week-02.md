@@ -30,6 +30,7 @@ No class - MLK Day.
 * Ben Vecchio: http://storm.cis.fordham.edu/~bvecchio1/week01/
 * Oscar Banh: http://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Assignments/Jan24/Jan24.html
 * Alexis Kim: http://storm.cis.fordham.edu/~akim64/Assignments/
+* Shormie Faruque: https://storm.cis.fordham.edu/~sfaruque/week01/
 
 ###### Assignment:
 * For Monday:
