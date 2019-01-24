@@ -28,6 +28,7 @@ No class - MLK Day.
 * Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/
 * Chase Cowley: http://storm.cis.fordham.edu/~cowley/InternetWeb/week01/index.html
 * Ben Vecchio: http://storm.cis.fordham.edu/~bvecchio1/week01/
+* Oscar Banh: http://storm.cis.fordham.edu/~obanh/InternetWeb/Assignments/Jan24/Jan24.html
 
 ###### Assignment:
 * For Monday:
