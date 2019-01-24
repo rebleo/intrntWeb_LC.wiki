@@ -15,4 +15,5 @@
 * [Rebecca](http://storm.cis.fordham.edu/~rleopold/week03/)
 ###### Homework:
 
-Chase Cowley: http://storm.cis.fordham.edu/~cowley/InternetWeb/week02/index.html
+* Chase Cowley: http://storm.cis.fordham.edu/~cowley/InternetWeb/week02/index.html
+* Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/Week2/
