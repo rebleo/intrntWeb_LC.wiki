@@ -7,6 +7,7 @@ No class - MLK Day.
 * [Living Standard HTML](https://html.spec.whatwg.org/)
 * [Can I Use ...](https://caniuse.com/)
 * [Dive into HTML 5](http://diveinto.html5doctor.com/) - Mark Pilgrim (extensive text on history, hows + whys of HTML 5)
+* [MDN HTML Elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
 * [Absolute vs. Relative File Paths](https://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/)
 * [Navigating File Paths w/ Unix](https://swcarpentry.github.io/shell-novice/02-filedir/)
 
