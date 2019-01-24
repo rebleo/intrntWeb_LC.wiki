@@ -40,6 +40,7 @@ No class - MLK Day.
 * Alexis Kim: http://storm.cis.fordham.edu/~akim64/Assignments/
 * Shormie Faruque: https://storm.cis.fordham.edu/~sfaruque/week01/
 * Lanqing(Daisy) Yang: http://storm.cis.fordham.edu/~lyang89/webProject/week1/
+* Alexander Etimos: http://storm.cis.fordham.edu/~etimos/week-01/
 
 ###### Assignment:
 * For Monday:
