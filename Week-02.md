@@ -44,7 +44,7 @@ No class - MLK Day.
 * John Hensley: http://storm.cis.fordham.edu/~jhensley1/homework/homework1/
 * Michael Keenan: http://storm.cis.fordham.edu/~mkeenan17/IWP/Week01/
 * Elizabeth Messina: [Assignment 1](http://storm.cis.fordham.edu/~emessina/week01/)
-* Cecil Hammett: http://storm.cis.fordham.edu/~chammett/
+
 
 ###### Assignment:
 * For Monday:
