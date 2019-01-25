@@ -27,6 +27,8 @@ No class - MLK Day.
 * Prototyping: WebDev Workflow
 * Publishing: yr Storm Server, SSH or SFTP
 * Intro to CSS
+* [Class Notes](https://github.com/rebleo/intrntWeb_LC/blob/master/week02/week2.pdf)
+
 ###### Special Note Moving Forward:
 * If you email me, please include [LC] in the subject line of your email. 
 * If you see a link on the wiki is either broken or directs to the RH section of this class please let me know immediately! 
