@@ -20,7 +20,7 @@
 * Alexis
 * Elizabeth - [Liz's Files](http://storm.cis.fordham.edu/~emessina/all/)
 * Steven
-* Tyler
+* Tyler - [Tyler's Homepage] (http://storm.cis.fordham.edu/~tpriestap/index.html"
 * Nevien
 * Matthew
 * Ben
