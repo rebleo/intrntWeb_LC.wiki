@@ -47,6 +47,7 @@ No class - MLK Day.
 * Michael Keenan: http://storm.cis.fordham.edu/~mkeenan17/IWP/Week01/
 * Elizabeth Messina: [Assignment 1](http://storm.cis.fordham.edu/~emessina/week01/)
 * Conway Wang: http://storm.cis.fordham.edu/~conwaywang/webprog/
+* Yihan Zhao: http://storm.cis.fordham.edu/~yzhao105/week1/
 
 
 ###### Assignment:
