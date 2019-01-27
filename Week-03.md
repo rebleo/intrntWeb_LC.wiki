@@ -19,3 +19,4 @@
 
 * Chase Cowley: http://storm.cis.fordham.edu/~cowley/InternetWeb/week02/index.html
 * Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/Week2/
+* Tyler Priestap: http://storm.cis.fordham.edu/~tpriestap/Assignments/Jan24/asn1index.html
