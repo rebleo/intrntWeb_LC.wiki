@@ -12,6 +12,8 @@
   * [CSS Flexbox](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox)
   * [MDN Centering an Element](https://developer.mozilla.org/en-US/docs/Web/CSS/Layout_cookbook/Center_an_element)
 
+#### HW:
+* [For Thursday](https://github.com/rebleo/intrntWeb_LC/wiki/Week-02#assignment) - Please post your work to the wiki before 6pm Wednesday Jan 30
 ***
 
 ##### Class 5 - Thursday January 31
