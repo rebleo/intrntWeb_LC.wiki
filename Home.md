@@ -17,7 +17,7 @@
 * Aram
 * Nina
 * Michael
-* Alexis - [Alexis's Assignment Site] (http://storm.cis.fordham.edu/~akim64/Assignments/)
+* Alexis - 
 * Elizabeth - [Liz's Files](http://storm.cis.fordham.edu/~emessina/all/)
 * Steven
 * Tyler - [Tyler's Homepage](http://storm.cis.fordham.edu/~tpriestap/index.html)
