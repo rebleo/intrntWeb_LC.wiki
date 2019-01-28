@@ -4,6 +4,7 @@
 * Intro to Web Design
 * CSS Ids + Classes
 * CSS Box Model
+* [Class Notes](https://github.com/rebleo/intrntWeb_LC/blob/master/week03/week03.pdf)
 
 ###### Resources:
 * CSS:
