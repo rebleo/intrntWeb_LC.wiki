@@ -49,6 +49,7 @@ No class - MLK Day.
 * Conway Wang: http://storm.cis.fordham.edu/~conwaywang/webprog/
 * Yihan Zhao: http://storm.cis.fordham.edu/~yzhao105/week1/
 * Nevien Shehadeh: http://storm.cis.fordham.edu/~nshehadeh/week_1/HW1.html 
+* Saad Baig: http://storm.cis.fordham.edu/~sbaig2/CISC3300/Week1/Assignments/hw1.html
 
 
 ###### Assignment:
