@@ -29,10 +29,10 @@
 
 ##### Class 5 - Thursday January 31
 ###### In Class:
+* Discuss Class Sites
+* CSS -
 ###### Intro to CSS HW:
 * [Rebecca](http://storm.cis.fordham.edu/~rleopold/week03/)
-###### Homework:
-
 * Chase Cowley: http://storm.cis.fordham.edu/~cowley/InternetWeb/week02/index.html
 * Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/Week2/
 * Tyler Priestap: http://storm.cis.fordham.edu/~tpriestap/Assignments/Jan24/asn1index.html
