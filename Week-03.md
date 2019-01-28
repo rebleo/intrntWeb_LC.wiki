@@ -1,8 +1,9 @@
 ##### Class 4 - Monday January 28
 ###### In Class:
-* HTML History
+* (Brief) HTML History
 * Intro to Web Design
-* More CSS
+* CSS Ids + Classes
+* CSS Box Model
 
 ###### Resources:
 * CSS:
