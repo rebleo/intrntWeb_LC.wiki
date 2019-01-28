@@ -1,4 +1,6 @@
-* Professor Leopold - [Rebecca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
+* Professor Leopold - [Re
+***
+becca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
 * Justin
 * Saad
 * Oscar
@@ -17,7 +19,7 @@
 * Aram
 * Nina
 * Michael
-* Alexis - 
+* Alexis - [Alexis's Assignment Site](http://storm.cis.fordham.edu/~akim64/Assignments/)
 * Elizabeth - [Liz's Files](http://storm.cis.fordham.edu/~emessina/all/)
 * Steven
 * Tyler - [Tyler's Homepage](http://storm.cis.fordham.edu/~tpriestap/index.html)
