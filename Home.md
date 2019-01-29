@@ -23,7 +23,7 @@ becca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
 * Elizabeth - [Liz's Files](http://storm.cis.fordham.edu/~emessina/all/)
 * Steven
 * Tyler - [Tyler's Homepage](http://storm.cis.fordham.edu/~tpriestap/index.html)
-* Nevien
+* Nevien- [Nevien's Class Page](http://storm.cis.fordham.edu/~nshehadeh/week2/classpage.html)
 * Matthew
 * Ben
 * Conway
