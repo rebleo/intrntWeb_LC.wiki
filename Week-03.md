@@ -37,3 +37,4 @@
 * Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/Week2/
 * Tyler Priestap: http://storm.cis.fordham.edu/~tpriestap/Assignments/Jan24/asn1index.html
 * Alexis Kim: http://storm.cis.fordham.edu/~akim64/Assignments/weekTwo.html
+* Julian Bayram: http://storm.cis.fordham.edu/~jbayram/web_programming/week02/index.html
