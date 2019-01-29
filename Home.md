@@ -8,7 +8,7 @@ becca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
 * Andrew
 * Joshua
 * Ismum
-* Chase [Chase's Storm Site}(http://storm.cis.fordham.edu/~cowley/InternetWeb/)
+* Chase [Chase's Storm Site](http://storm.cis.fordham.edu/~cowley/InternetWeb/)
 * Elle (Zixuan)
 * Mollie
 * Alex
