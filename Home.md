@@ -28,6 +28,6 @@ becca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
 * Ben
 * Conway
 * jack(Guangning)
-* Daisy (Lanqing)
+* Daisy (Lanqing)[Daisy's Storm Site](http://storm.cis.fordham.edu/~lyang89/internetWeb/
 * Yihan
 * Jia Rui - [Jia's Simple Site](https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/)
