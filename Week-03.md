@@ -42,3 +42,4 @@
 * Lanqing(Daisy) Yang: http://storm.cis.fordham.edu/~lyang89/internetWeb/Week2/
 * Andrew Bibire: http://storm.cis.fordham.edu/~abibire/wk2.html
 * Shormie Faruque: https://storm.cis.fordham.edu/~sfaruque/CISC_3300_Spring_2019/long_live_web.html
+* Oscar Banh: https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Week%202/
