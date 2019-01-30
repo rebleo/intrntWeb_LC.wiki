@@ -38,7 +38,7 @@ No class - MLK Day.
 * Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/Week1/
 * Chase Cowley: http://storm.cis.fordham.edu/~cowley/InternetWeb/week01/index.html
 * Ben Vecchio: http://storm.cis.fordham.edu/~bvecchio1/week01/
-* Oscar Banh: http://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Assignments/Jan24/Jan24.html
+* Oscar Banh: https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Week%201/
 * Alexis Kim: http://storm.cis.fordham.edu/~akim64/Assignments/
 * Shormie Faruque: https://storm.cis.fordham.edu/~sfaruque/week01/
 * Lanqing(Daisy) Yang: http://storm.cis.fordham.edu/~lyang89/internetWeb/Week1/
