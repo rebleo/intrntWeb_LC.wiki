@@ -3,7 +3,7 @@
 becca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
 * Justin
 * Saad
-* Oscar [Oscar's Storm Site])https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/)
+* Oscar [Oscar's Storm Site](https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/)
 * Julian [Julian's Storm Site](http://http://storm.cis.fordham.edu/~jbayram/web_programming/)
 * Andrew [Andrew's Site](http://storm.cis.fordham.edu/~abibire/)
 * Joshua
