@@ -39,3 +39,4 @@
 * Alexis Kim: http://storm.cis.fordham.edu/~akim64/Assignments/weekTwo.html
 * Julian Bayram: http://storm.cis.fordham.edu/~jbayram/web_programming/week02/index.html
 * Nevien Shehadeh:http://storm.cis.fordham.edu/~nshehadeh/week2/classpage.html
+* Lanqing(Daisy) Yang: http://storm.cis.fordham.edu/~lyang89/internetWeb/Week2/
