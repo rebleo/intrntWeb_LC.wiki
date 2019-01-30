@@ -12,7 +12,7 @@ becca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
 * Elle (Zixuan)
 * Mollie
 * Alex
-* Shormie
+* Shormie -  [Shormie's Storm Site](https://storm.cis.fordham.edu/~sfaruque/CISC_3300_Spring_2019/)
 * Maneesh
 * Cecil
 * John
