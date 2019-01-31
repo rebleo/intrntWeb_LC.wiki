@@ -29,7 +29,7 @@
 
 
 ***
-##### Undrstng Comics Response:
+##### HW3 Undrstng Comics Response:
 * 
 
 ##### Class 7 - Thursday February 7
