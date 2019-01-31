@@ -1,6 +1,5 @@
-* Professor Leopold - [Re
+* Professor Leopold - [Rebecca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
 ***
-becca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
 * Justin
 * Saad
 * Oscar [Oscar's Storm Site](https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/)
