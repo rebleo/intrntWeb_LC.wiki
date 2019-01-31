@@ -18,7 +18,7 @@ becca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
 * John
 * Aram
 * Nina
-* Michael - [Mike's Storm Site](https://storm.cis.fordham.edu/~mkeenan17/IWP/Landing_Page/)
+* Michael - [Mike's Storm Site](https://storm.cis.fordham.edu/~mkeenan17/IWP)
 * Alexis - [Alexis's Assignment Site](http://storm.cis.fordham.edu/~akim64/Assignments/)
 * Elizabeth - [Liz's Files](http://storm.cis.fordham.edu/~emessina/all/)
 * Steven
