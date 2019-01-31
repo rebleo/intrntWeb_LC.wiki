@@ -37,7 +37,7 @@
 ##### HW:
 * For Monday
   1. Change the favio icon on your class site. 
-  2. Add this line of html to the header for your site: <meta name="viewport" content="width=device-width, initial-scale=1.0”>
+  2. Read about + add this line of html to the header for your site: [<meta name="viewport" content="width=device-width, initial-scale=1.0”>](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
 
 ###### Intro to CSS HW:
 * [Rebecca](http://storm.cis.fordham.edu/~rleopold/week03/)
