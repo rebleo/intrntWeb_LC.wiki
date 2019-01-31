@@ -62,5 +62,5 @@
 * Ben Vecchio: https://storm.cis.fordham.edu/~bvecchio1/week02/
 * Matthew Sullivan: [1-31](https://storm.cis.fordham.edu/~msullivan138/1-31/)
 * John Hensley: https://storm.cis.fordham.edu/~jhensley1/home/index.html
-* Elle (Zixuan) Cui: http://storm.cis.fordham.edu/~zcui7/public_html/WEB/Week2/
+* Elle (Zixuan) Cui: http://storm.cis.fordham.edu/~zcui7/WEB/Week2/
 * Alex Etimos: https://storm.cis.fordham.edu/~etimos/
