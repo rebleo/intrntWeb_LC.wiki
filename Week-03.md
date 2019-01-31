@@ -33,7 +33,10 @@
 ##### Class 5 - Thursday January 31
 ###### In Class:
 * Discuss Class Sites
-* CSS -
+* Designing for the Web - Typography
+* CSS 
+  * Review Box Model
+  * Intro Responsive Web Design?
 ##### HW:
 * For Monday
   1. Read [Understanding Comics](http://oldobjectsnewideas.com/_reading/_mcCloudUnderstandingComics.pdf) - Scott McCloud (at least chapters 2 + 6) + write a response in an html page at week 3 of your class site. Please use txt + image to illustrate your points.
