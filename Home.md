@@ -9,7 +9,7 @@ becca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
 * Joshua
 * Ismum
 * Chase - [Chase's Storm Site](http://storm.cis.fordham.edu/~cowley/InternetWeb/)
-* Elle (Zixuan)
+* Elle (Zixuan) - [Elle's Estate - Welcome!](http://storm.cis.fordham.edu/~zcui7/public_html/WEB)
 * Mollie
 * Alex
 * Shormie -  [Shormie's Storm Site](https://storm.cis.fordham.edu/~sfaruque/CISC_3300_Spring_2019/)
