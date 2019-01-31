@@ -22,6 +22,8 @@
   * MDN - [Styling Boxes](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_boxes)
   * MDN - [CSS Positioning](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning)
   * MDN - [More Floating Elements](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
+  * [W3 CSS Box Model](https://www.w3schools.com/css/css_boxmodel.asp)
+* [Chrome Developer Tools](https://developers.google.com/web/tools/chrome-devtools/)
 
 ##### HW:
 * [For Thursday](https://github.com/rebleo/intrntWeb_LC/wiki/Week-02#assignment) - Please post your work to the wiki before 6pm Wednesday Jan 30
