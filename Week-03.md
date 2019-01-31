@@ -64,3 +64,4 @@
 * John Hensley: https://storm.cis.fordham.edu/~jhensley1/home/index.html
 * Elle (Zixuan) Cui: http://storm.cis.fordham.edu/~zcui7/WEB/Week2/
 * Alex Etimos: https://storm.cis.fordham.edu/~etimos/
+* Conway Wang: https://storm.cis.fordham.edu/~conwaywang/
