@@ -22,7 +22,8 @@
   * MDN - [Styling Boxes](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_boxes)
   * MDN - [CSS Positioning](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning)
   * MDN - [More Floating Elements](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
-  * [Collapsing Margins](https://www.sitepoint.com/collapsing-margins/)
+* [Collapsing Margins](https://www.sitepoint.com/collapsing-margins/)
+* [Box Model For In-Line Elements](https://hacks.mozilla.org/2015/03/understanding-inline-box-model/)
 * [Chrome Developer Tools](https://developers.google.com/web/tools/chrome-devtools/)
 
 ##### HW:
