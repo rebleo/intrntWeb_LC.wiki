@@ -46,6 +46,7 @@
 * Andrew Bibire: http://storm.cis.fordham.edu/~abibire/wk2.html
 * Shormie Faruque: https://storm.cis.fordham.edu/~sfaruque/CISC_3300_Spring_2019/long_live_web.html
 * Oscar Banh: https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Week%202/
+* Elizabeth Messina: https://storm.cis.fordham.edu/~emessina/week02/ 
 * Yihan Zhao: https://storm.cis.fordham.edu/~yzhao105/week2/
 * Ben Vecchio: https://storm.cis.fordham.edu/~bvecchio1/week02/
 * Matthew Sullivan: [1-31](https://storm.cis.fordham.edu/~msullivan138/1-31/)
