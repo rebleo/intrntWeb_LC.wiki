@@ -13,7 +13,7 @@
 * Alex
 * Shormie -  [Shormie's Storm Site](https://storm.cis.fordham.edu/~sfaruque/CISC_3300_Spring_2019/)
 * Maneesh
-* Cecil
+* Cecil - [Cecil's Storm Site] (https://storm.cis.fordham.edu/~chammett/)
 * John
 * Aram
 * Nina
