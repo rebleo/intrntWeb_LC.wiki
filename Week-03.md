@@ -22,7 +22,7 @@
   * MDN - [Styling Boxes](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_boxes)
   * MDN - [CSS Positioning](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning)
   * MDN - [More Floating Elements](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Floats)
-  * [W3 CSS Box Model](https://www.w3schools.com/css/css_boxmodel.asp)
+  * [Collapsing Margins](https://www.sitepoint.com/collapsing-margins/)
 * [Chrome Developer Tools](https://developers.google.com/web/tools/chrome-devtools/)
 
 ##### HW:
