@@ -56,6 +56,7 @@ Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wik
 * Shormie Faruque: https://storm.cis.fordham.edu/~sfaruque/CISC_3300_Spring_2019/week_three.html
 * Matthew Sullivan: https://storm.cis.fordham.edu/~msullivan138/2-4/
 * Oscar Banh: https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Week%203/
+* Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/Week3/
 
 ##### Class 7 - Thursday February 7
 * Look at HW
