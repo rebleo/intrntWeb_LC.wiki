@@ -48,6 +48,6 @@
 
 ***
 ##### HW3 Undrstng Comics Response:
-* 
+* Ben Vecchio: https://storm.cis.fordham.edu/~bvecchio1/week03/
 
 ##### Class 7 - Thursday February 7
