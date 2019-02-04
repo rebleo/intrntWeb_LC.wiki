@@ -2,10 +2,11 @@
 * Responsive Web Design
 ##### Resources
 * HTML:
-  * [MDN HTML <article>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article)
-  * [MDN <section>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section)
-  * [MDN <header>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/header)
-  * [MDN <footer>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer)
+  * [MDN article tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article)
+  * [MDN section tag ](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section)
+  * [MDN header tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/header)
+  * [MDN footer tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer)
+  * [MDN navigation tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav)
 * CSS:
   * [MDN CSS Positioning](https://developer.mozilla.org/en-US/docs/Web/CSS/position)
   * [Responsive Meta Tag](https://css-tricks.com/snippets/html/responsive-meta-tag/)
