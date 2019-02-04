@@ -58,3 +58,4 @@ Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wik
 * Oscar Banh: https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Week%203/
 
 ##### Class 7 - Thursday February 7
+* Look at HW
