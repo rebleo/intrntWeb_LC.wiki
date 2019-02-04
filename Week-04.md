@@ -1,5 +1,7 @@
 ##### Class 6 - Monday February 4
+* Flex Layout
 * Responsive Web Design
+
 ##### Resources
 * HTML:
   * [MDN article tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article)
