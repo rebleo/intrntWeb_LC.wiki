@@ -52,5 +52,6 @@
 * Alexis Kim: https://storm.cis.fordham.edu/~akim64/Assignments/weekThree.html
 * Lanqing(Daisy) Yang: https://storm.cis.fordham.edu/~lyang89/internetWeb/Week3/
 * Tyler Priestap: https://storm.cis.fordham.edu/~tpriestap/Assignments/Feb4/feb3Mon.html
+* Shormie Faruque: https://storm.cis.fordham.edu/~sfaruque/CISC_3300_Spring_2019/week_three.html
 
 ##### Class 7 - Thursday February 7
