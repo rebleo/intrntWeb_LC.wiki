@@ -49,5 +49,6 @@
 ***
 ##### HW3 Undrstng Comics Response:
 * Ben Vecchio: https://storm.cis.fordham.edu/~bvecchio1/week03/
+* Alexis Kim: https://storm.cis.fordham.edu/~akim64/Assignments/weekThree.html
 
 ##### Class 7 - Thursday February 7
