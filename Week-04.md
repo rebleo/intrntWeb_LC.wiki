@@ -44,7 +44,8 @@
   * [Canva - Font Pairing](https://www.canva.com/learn/the-ultimate-guide-to-font-pairing/)
   * [Canva - Font Pairing Tool](https://www.canva.com/font-combinations)
   * [Type.io](http://typ.io/)
-
+#### HW:
+Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wiki/Week-03#hw-1) + post below.
 
 ***
 ##### HW3 Undrstng Comics Response:
