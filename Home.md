@@ -23,7 +23,7 @@
 * Steven
 * Tyler - [Tyler's Homepage](http://storm.cis.fordham.edu/~tpriestap/index.html)
 * Nevien- [Nevien's Class Page](http://storm.cis.fordham.edu/~nshehadeh/week2/classpage.html)
-* Matthew - [Matthew's Storm Site](https://storm.cis.fordham.edu/~msullivan138/mainIndex)
+* Matthew - [Matthew's Storm Site](https://storm.cis.fordham.edu/~msullivan138/index)
 * Ben - [Ben's Page](https://storm.cis.fordham.edu/~bvecchio1/)
 * Conway [Conway's Page](https://storm.cis.fordham.edu/~conwaywang/)
 * jack(Guangning)
