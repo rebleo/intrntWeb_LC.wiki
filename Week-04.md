@@ -58,6 +58,6 @@ Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wik
 * Oscar Banh: https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Week%203/
 * Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/Week3/
 * Julian Bayram: https://storm.cis.fordham.edu/~jbayram/web_programming/week03/index.html
-
+* Chase Cowley: https://storm.cis.fordham.edu/~cowley/InternetWeb/week03/index.html
 ##### Class 7 - Thursday February 7
 * Look at HW
