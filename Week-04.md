@@ -25,9 +25,10 @@
   * [MDN font-style](https://developer.mozilla.org/en-US/docs/Web/CSS/font-style)
   * [MDN font-weight](https://developer.mozilla.org/en-US/docs/Web/CSS/font-weight)
   * [MDN letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing)
-* [Responsive Meta Tag](https://css-tricks.com/snippets/html/responsive-meta-tag/)
-* [Viewport Meta Tag](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
-* [960 Grid System](https://960.gs/)
+* Responsive Web Design:
+  * [Responsive Meta Tag](https://css-tricks.com/snippets/html/responsive-meta-tag/)
+  * [Viewport Meta Tag](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
+  * [Mobile First](https://responsivedesign.is/strategy/page-layout/mobile-first/)
 
 ##### Inspiration:
 * Good website design!
