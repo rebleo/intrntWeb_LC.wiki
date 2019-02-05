@@ -1,4 +1,5 @@
 ##### Class 6 - Monday February 4
+* Discuss HW #3 - Understanding Comics
 * Flex Layout
 * Responsive Web Design
 
@@ -61,7 +62,8 @@ Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wik
 * Julian Bayram: https://storm.cis.fordham.edu/~jbayram/web_programming/week03/index.html
 * Chase Cowley: https://storm.cis.fordham.edu/~cowley/InternetWeb/week03/index.html
 ##### Class 7 - Thursday February 7
-* Look at HW
+* Look at HW - Understanding Comics
+* 
 ##### HW:
 * Be sure to complete the Flex Box exercise - [Flexible Froggy](https://flexboxfroggy.com/)
 * Responsive Images - Create a new webpage for week 4 - go through this [MDN Exercise](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images) + create a responsive page according to the tutorial.
