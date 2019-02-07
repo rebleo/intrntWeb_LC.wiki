@@ -19,7 +19,7 @@
 * Nina - https://storm.cis.fordham.edu/~nhudak3/InternetWeb/
 * Michael - [Mike's Storm Site](https://storm.cis.fordham.edu/~mkeenan17/IWP)
 * Alexis - [Alexis's Assignment Site](http://storm.cis.fordham.edu/~akim64/Assignments/)
-* Elizabeth - [Liz's Files](http://storm.cis.fordham.edu/~emessina/all/)
+* Elizabeth - [Liz's Site](http://storm.cis.fordham.edu/~emessina/)
 * Steven
 * Tyler - [Tyler's Homepage](http://storm.cis.fordham.edu/~tpriestap/index.html)
 * Nevien- [Nevien's Class Page](http://storm.cis.fordham.edu/~nshehadeh/week2/classpage.html)
