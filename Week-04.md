@@ -56,21 +56,23 @@ Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wik
 * Tyler Priestap: https://storm.cis.fordham.edu/~tpriestap/Assignments/Feb4/feb3Mon.html
 * Shormie Faruque: https://storm.cis.fordham.edu/~sfaruque/CISC_3300_Spring_2019/week_three.html
 * Matthew Sullivan: https://storm.cis.fordham.edu/~msullivan138/2-4/
-* Oscar Banh: https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Week%203/
 * Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/Week3/
-* Elizabeth Messina: https://storm.cis.fordham.edu/~emessina/week03/
 * Julian Bayram: https://storm.cis.fordham.edu/~jbayram/web_programming/week03/index.html
 * Chase Cowley: https://storm.cis.fordham.edu/~cowley/InternetWeb/week03/index.html
+***
+* Oscar Banh: https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Week%203/
+* Elizabeth Messina: https://storm.cis.fordham.edu/~emessina/week03/
 * Yihan Zhao: https://storm.cis.fordham.edu/~yzhao105/week3/
 * John Hensley: https://storm.cis.fordham.edu/~jhensley1/home/homework2/week2.html
 * Saad Baig: [Assignment 3](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Week3/)
 * Nina Hudak: https://storm.cis.fordham.edu/~nhudak3/InternetWeb/week3.html
 * Nevien Shehadeh: https://storm.cis.fordham.edu/~nshehadeh/week3/week_3.html
-***
 * Andrew Bibire: https://storm.cis.fordham.edu/~abibire/wk4.html
+
 ##### Class 7 - Thursday February 7
 * Look at HW - Understanding Comics
-* 
+* CSS Animation
 ##### HW:
 * Be sure to complete the Flex Box exercise - [Flexible Froggy](https://flexboxfroggy.com/)
 * Responsive Images - Create a new Storm webpage for week 4 - go through this [MDN Exercise](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images) + create a responsive page according to the tutorial.
+* Add a Flex box to your class site main page. If you can't think of an alternative make a nav bar inspired by the one we looked at in class this week. 
