@@ -66,3 +66,4 @@
 * Alex Etimos: https://storm.cis.fordham.edu/~etimos/
 * Conway Wang: https://storm.cis.fordham.edu/~conwaywang/
 * Michael Keenan: https://storm.cis.fordham.edu/~mkeenan17/IWP/Week03/
+* Cecil Hammett: https://storm.cis.fordham.edu/~chammett/week_3/week_3.html
