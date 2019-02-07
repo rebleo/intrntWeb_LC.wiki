@@ -12,6 +12,7 @@
   * [MDN navigation tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav)
 * CSS:
   * [MDN CSS box-sizing](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing)
+  * [Text Overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/text-overflow)
   * [MDN CSS Positioning](https://developer.mozilla.org/en-US/docs/Web/CSS/position)
   * [Responsive Meta Tag](https://css-tricks.com/snippets/html/responsive-meta-tag/)
   * [Viewport Meta Tag](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
