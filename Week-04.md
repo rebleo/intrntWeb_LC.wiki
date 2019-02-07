@@ -61,6 +61,8 @@ Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wik
 * Elizabeth Messina: https://storm.cis.fordham.edu/~emessina/week03/
 * Julian Bayram: https://storm.cis.fordham.edu/~jbayram/web_programming/week03/index.html
 * Chase Cowley: https://storm.cis.fordham.edu/~cowley/InternetWeb/week03/index.html
+* Yihan Zhao: https://storm.cis.fordham.edu/~yzhao105/week3/
+
 ***
 * Andrew Bibire: https://storm.cis.fordham.edu/~abibire/wk4.html
 ##### Class 7 - Thursday February 7
