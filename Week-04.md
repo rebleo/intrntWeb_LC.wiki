@@ -65,7 +65,7 @@ Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wik
 * John Hensley: https://storm.cis.fordham.edu/~jhensley1/home/homework2/week2.html
 * Saad Baig: [Assignment 3](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Week3/)
 * Nina Hudak: https://storm.cis.fordham.edu/~nhudak3/InternetWeb/week3.html
-
+* Nevien Shehadeh: https://storm.cis.fordham.edu/~nshehadeh/week3/week_3.html
 ***
 * Andrew Bibire: https://storm.cis.fordham.edu/~abibire/wk4.html
 ##### Class 7 - Thursday February 7
