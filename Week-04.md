@@ -70,6 +70,7 @@ Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wik
 * Nina Hudak: https://storm.cis.fordham.edu/~nhudak3/InternetWeb/week3.html
 * Nevien Shehadeh: https://storm.cis.fordham.edu/~nshehadeh/week3/week_3.html
 * Andrew Bibire: https://storm.cis.fordham.edu/~abibire/wk4.html
+* Michael Keenan: https://storm.cis.fordham.edu/~mkeenan17/IWP/Week03/
 
 ##### Class 7 - Thursday February 7
 * Look at HW - Understanding Comics
