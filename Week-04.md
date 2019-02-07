@@ -62,6 +62,7 @@ Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wik
 * Julian Bayram: https://storm.cis.fordham.edu/~jbayram/web_programming/week03/index.html
 * Chase Cowley: https://storm.cis.fordham.edu/~cowley/InternetWeb/week03/index.html
 * Yihan Zhao: https://storm.cis.fordham.edu/~yzhao105/week3/
+* John Hensley: https://storm.cis.fordham.edu/~jhensley1/home/homework2/week2.html
 
 ***
 * Andrew Bibire: https://storm.cis.fordham.edu/~abibire/wk4.html
