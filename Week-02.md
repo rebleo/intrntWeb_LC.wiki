@@ -43,7 +43,7 @@ No class - MLK Day.
 * Shormie Faruque: https://storm.cis.fordham.edu/~sfaruque/week01/
 * Lanqing(Daisy) Yang: http://storm.cis.fordham.edu/~lyang89/internetWeb/Week1/
 * Alexander Etimos: http://storm.cis.fordham.edu/~etimos/week-01/
-* John Hensley: http://storm.cis.fordham.edu/~jhensley1/home/homework1/
+* John Hensley: http://storm.cis.fordham.edu/~jhensley1/home/homework1/week1.html
 * Michael Keenan: http://storm.cis.fordham.edu/~mkeenan17/IWP/Week01/
 * Elizabeth Messina: [Assignment 1](http://storm.cis.fordham.edu/~emessina/week01/)
 * Conway Wang: http://storm.cis.fordham.edu/~conwaywang/webprog/
