@@ -6,7 +6,7 @@
 * Julian [Julian's Storm Site](http://http://storm.cis.fordham.edu/~jbayram/web_programming/)
 * Andrew [Andrew's Site](http://storm.cis.fordham.edu/~abibire/)
 * Joshua
-* Ismum [Ismum's Site](https://storm.cis.fordham.edu/~ichowdhury4/)
+* Ismum [Ismum's Site](https://storm.cis.fordham.edu/~ichowdhury4/public_html/Ismum_Chowdhury_portfolio)
 * Chase - [Chase's Storm Site](http://storm.cis.fordham.edu/~cowley/InternetWeb/)
 * Elle (Zixuan) - [Elle's Estate - Welcome!](http://storm.cis.fordham.edu/~zcui7/WEB)
 * Mollie
