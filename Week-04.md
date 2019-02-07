@@ -75,7 +75,7 @@ Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wik
 ##### Class 7 - Thursday February 7
 * Look at HW - Understanding Comics
 * Box Sizing + Grid Layout
-* CSS Animation
+* Intro CSS Animation
 
 ##### HW:
 * Be sure to complete the Flex Box exercise - [Flexible Froggy](https://flexboxfroggy.com/)
