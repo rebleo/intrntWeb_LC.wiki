@@ -22,7 +22,7 @@
 * Elizabeth - [Liz's Site](http://storm.cis.fordham.edu/~emessina/)
 * Steven
 * Tyler - [Tyler's Homepage](http://storm.cis.fordham.edu/~tpriestap/index.html)
-* Nevien- [Nevien's Class Page](http://storm.cis.fordham.edu/~nshehadeh/week2/classpage.html)
+* Nevien- [Nevien's Class Page](https://storm.cis.fordham.edu/~nshehadeh/internetWeb/)
 * Matthew - [Matthew's Storm Site](https://storm.cis.fordham.edu/~msullivan138/homepage/)
 * Ben - [Ben's Page](https://storm.cis.fordham.edu/~bvecchio1/)
 * Conway [Conway's Page](https://storm.cis.fordham.edu/~conwaywang/)
