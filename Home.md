@@ -14,7 +14,7 @@
 * Shormie -  [Shormie's Storm Site](https://storm.cis.fordham.edu/~sfaruque/CISC_3300_Spring_2019/)
 * Maneesh
 * Cecil - [Cecil's Storm Site](https://storm.cis.fordham.edu/~chammett/)
-* John
+* John - [John's Storm Site](https://storm.cis.fordham.edu/~jhensley1/home/)
 * Aram
 * Nina - https://storm.cis.fordham.edu/~nhudak3/InternetWeb/
 * Michael - [Mike's Storm Site](https://storm.cis.fordham.edu/~mkeenan17/IWP)
