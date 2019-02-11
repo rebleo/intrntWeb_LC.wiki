@@ -52,7 +52,7 @@
 * Tyler Priestap: http://storm.cis.fordham.edu/~tpriestap/Assignments/Jan24/asn1index.html
 * Alexis Kim: http://storm.cis.fordham.edu/~akim64/Assignments/weekTwo.html
 * Julian Bayram: http://storm.cis.fordham.edu/~jbayram/web_programming/week02/index.html
-* Nevien Shehadeh:http://storm.cis.fordham.edu/~nshehadeh/week2/classpage.html
+* Nevien Shehadeh:https://storm.cis.fordham.edu/~nshehadeh/internetWeb/
 * Lanqing(Daisy) Yang: http://storm.cis.fordham.edu/~lyang89/internetWeb/Week2/
 * Andrew Bibire: http://storm.cis.fordham.edu/~abibire/wk2.html
 * Shormie Faruque: https://storm.cis.fordham.edu/~sfaruque/CISC_3300_Spring_2019/long_live_web.html
