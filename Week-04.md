@@ -57,7 +57,7 @@ Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wik
 * Lanqing(Daisy) Yang: https://storm.cis.fordham.edu/~lyang89/internetWeb/Week3/
 * Tyler Priestap: https://storm.cis.fordham.edu/~tpriestap/Assignments/Feb4/feb3Mon.html
 * Shormie Faruque: https://storm.cis.fordham.edu/~sfaruque/CISC_3300_Spring_2019/week_three.html
-* Matthew Sullivan: https://storm.cis.fordham.edu/~msullivan138/2-4/
+* Matthew Sullivan: https://storm.cis.fordham.edu/~msullivan138/homepage/2-4/
 * Jiarui Zheng: https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/Week3/
 * Julian Bayram: https://storm.cis.fordham.edu/~jbayram/web_programming/week03/index.html
 * Chase Cowley: https://storm.cis.fordham.edu/~cowley/InternetWeb/week03/index.html
