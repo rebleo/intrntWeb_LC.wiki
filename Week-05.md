@@ -1,6 +1,6 @@
 ##### Class 8 - Monday February 11
+* Image formats for the Web
 * Transitions + Animation in CSS
-* Misc CSS
 
 ##### Resources:
 * [CSS: Centering Things](https://www.w3.org/Style/Examples/007/center.en.html#block)
@@ -25,3 +25,6 @@
 ***
 
 ##### Class 9 - Thursday February 14
+* Look at Week 04 HW
+* Sitemaps + Wireframes
+* CSS Misc
