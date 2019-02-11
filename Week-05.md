@@ -11,7 +11,7 @@
   * [MDN @keyframes at-rule](https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes)
   * [Daneden's Animation Repo](https://github.com/daneden/animate.css)
   * [Lynda Tutorial CSS Animation](https://www.lynda.com/CSS-tutorials/CSS-Animation/439683-2.html)
-
+* [MDN - Intro to XML](https://developer.mozilla.org/en-US/docs/Web/XML/XML_introduction)
 ***
 
 ##### Class 9 - Thursday February 14
