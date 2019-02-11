@@ -48,7 +48,7 @@ No class - MLK Day.
 * Elizabeth Messina: [Assignment 1](http://storm.cis.fordham.edu/~emessina/week01/)
 * Conway Wang: http://storm.cis.fordham.edu/~conwaywang/webprog/
 * Yihan Zhao: http://storm.cis.fordham.edu/~yzhao105/week1/
-* Nevien Shehadeh: http://storm.cis.fordham.edu/~nshehadeh/week_1/HW1.html 
+* Nevien Shehadeh: https://storm.cis.fordham.edu/~nshehadeh/internetWeb/week1.html 
 * Saad Baig: [Assignment 1](http://storm.cis.fordham.edu/~sbaig2/CISC3300/Week1/Assignments/hw1.html)
 * Julian Bayram: http://storm.cis.fordham.edu/~jbayram/web_programming/week01/index.html
 * Matthew Sullivan: [1-24](https://storm.cis.fordham.edu/~msullivan138/homepage/1-24/)
