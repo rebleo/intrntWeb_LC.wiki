@@ -11,7 +11,7 @@
 * Elle (Zixuan) - [Elle's Estate - Welcome!](http://storm.cis.fordham.edu/~zcui7/WEB)
 * Mollie
 * Alex - [Alex's Storm Site](https://storm.cis.fordham.edu/~etimos/)
-* Shormie -  [Shormie's Storm Site](https://storm.cis.fordham.edu/~sfaruque/CISC_3300_Spring_2019/)
+* Shormie -  [Shormie's Storm Site](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/)
 * Maneesh
 * Cecil - [Cecil's Storm Site](https://storm.cis.fordham.edu/~chammett/)
 * John - [John's Storm Site](https://storm.cis.fordham.edu/~jhensley1/home/)
