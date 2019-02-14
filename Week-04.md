@@ -73,6 +73,7 @@ Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wik
 * Andrew Bibire: https://storm.cis.fordham.edu/~abibire/index.html
 * Michael Keenan: https://storm.cis.fordham.edu/~mkeenan17/IWP/Week03/
 * Joshua Choi: https://www.joshmchoi.com/wip.html
+* Justin Andrada: https://storm.cis.fordham.edu/~jandrada/html/Week04Asgn.html
 
 ##### Class 7 - Thursday February 7
 * Look at HW - Understanding Comics
