@@ -4,6 +4,7 @@
 
 ##### Resources:
 * CSS Grids: 
+  * [MDN Grid Layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)
   * [CSS Tricks - Guide to Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
   * [960 Grid Systems](https://960.gs/)
   * [Bootstrap](https://getbootstrap.com/docs/3.4/javascript/)
