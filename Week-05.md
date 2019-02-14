@@ -16,6 +16,7 @@
 * Images:
   * [Lossless Data Compression](https://en.wikipedia.org/wiki/Lossless_compression)
   * [Lossy Data Compression](https://en.wikipedia.org/wiki/Lossy_compression)
+* [960 Grid Systems](https://960.gs/)
 * [Bootstrap](https://getbootstrap.com/docs/3.4/javascript/)
 #### HW:
 * Read:
