@@ -70,7 +70,7 @@ Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wik
 * Nina Hudak: https://storm.cis.fordham.edu/~nhudak3/InternetWeb/week3.html
 * Nevien Shehadeh: https://storm.cis.fordham.edu/~nshehadeh/internetWeb/week3.html
 * Cecil Hammett: https://storm.cis.fordham.edu/~chammett/week_3/week_3.html
-* Andrew Bibire: https://storm.cis.fordham.edu/~abibire/wk4.html
+* Andrew Bibire: https://storm.cis.fordham.edu/~abibire/index.html
 * Michael Keenan: https://storm.cis.fordham.edu/~mkeenan17/IWP/Week03/
 * Joshua Choi: https://www.joshmchoi.com/wip.html
 
