@@ -4,6 +4,7 @@
 
 ##### Resources:
 * CSS Grids: 
+  * [MDN Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/grid)
   * [MDN Grid Layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)
   * [CSS Tricks - Guide to Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
   * [960 Grid Systems](https://960.gs/)
@@ -15,6 +16,7 @@
   * [CSS Background Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Backgrounds_and_Borders)
   * [@fontface](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face)
   * [Media Queries](https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries)
+* [FlexBox Builder (!)](https://flexbox.webflow.com/)
 * CSS Animation:
   * [Disney's 12 Principles of Animation](http://oldobjectsnewideas.com/_reading/Disney12Principles.pdf)
   * [List of Animatable CSS Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties)
