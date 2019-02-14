@@ -8,7 +8,9 @@
   * [CSS Tricks - Guide to Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
   * [960 Grid Systems](https://960.gs/)
   * [Bootstrap](https://getbootstrap.com/docs/3.4/javascript/)
-* [CSS: Centering Things](https://www.w3.org/Style/Examples/007/center.en.html#block)
+* CSS Misc:
+  * [CSS: Centering Things](https://www.w3.org/Style/Examples/007/center.en.html#block)
+  * [CSS Calc](https://developer.mozilla.org/en-US/docs/Web/CSS/calc)
 * CSS Animation:
   * [Disney's 12 Principles of Animation](http://oldobjectsnewideas.com/_reading/Disney12Principles.pdf)
   * [List of Animatable CSS Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties)
