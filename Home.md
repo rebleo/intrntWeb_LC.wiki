@@ -3,7 +3,7 @@
 * Justin [Justin's Site](https://storm.cis.fordham.edu/~jandrada/html/home.html)
 * Saad
 * Oscar [Oscar's Storm Site](https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/)
-* Julian [Julian's Storm Site](http://http://storm.cis.fordham.edu/~jbayram/web_programming/)
+* Julian [Julian's Storm Site](https://storm.cis.fordham.edu/~jbayram/web_programming/)
 * Andrew [Andrew's Site](http://storm.cis.fordham.edu/~abibire/)
 * Joshua
 * Ismum [Ismum's Site](https://storm.cis.fordham.edu/~ichowdhury4/Ismum_Chow_portfolio/home.html)
