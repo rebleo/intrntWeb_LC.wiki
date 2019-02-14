@@ -16,6 +16,7 @@
 * Images:
   * [Lossless Data Compression](https://en.wikipedia.org/wiki/Lossless_compression)
   * [Lossy Data Compression](https://en.wikipedia.org/wiki/Lossy_compression)
+* [Bootstrap](https://getbootstrap.com/docs/3.4/javascript/)
 #### HW:
 * Read:
   * [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reilly, 2005
