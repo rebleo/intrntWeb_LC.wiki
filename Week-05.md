@@ -3,6 +3,10 @@
 * Transitions + Animation in CSS
 
 ##### Resources:
+* CSS Grids: 
+  * [CSS Tricks - Guide to Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
+  * [960 Grid Systems](https://960.gs/)
+  * [Bootstrap](https://getbootstrap.com/docs/3.4/javascript/)
 * [CSS: Centering Things](https://www.w3.org/Style/Examples/007/center.en.html#block)
 * CSS Animation:
   * [Disney's 12 Principles of Animation](http://oldobjectsnewideas.com/_reading/Disney12Principles.pdf)
@@ -16,10 +20,7 @@
 * Images:
   * [Lossless Data Compression](https://en.wikipedia.org/wiki/Lossless_compression)
   * [Lossy Data Compression](https://en.wikipedia.org/wiki/Lossy_compression)
-* 
-* [CSS Tricks - Guide to Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
-* [960 Grid Systems](https://960.gs/)
-* [Bootstrap](https://getbootstrap.com/docs/3.4/javascript/)
+
 #### HW:
 * Read:
   * [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reilly, 2005
