@@ -16,6 +16,8 @@
 * Images:
   * [Lossless Data Compression](https://en.wikipedia.org/wiki/Lossless_compression)
   * [Lossy Data Compression](https://en.wikipedia.org/wiki/Lossy_compression)
+* 
+* [CSS Tricks - Guide to Grids](https://css-tricks.com/snippets/css/complete-guide-grid/)
 * [960 Grid Systems](https://960.gs/)
 * [Bootstrap](https://getbootstrap.com/docs/3.4/javascript/)
 #### HW:
@@ -28,5 +30,7 @@
 
 ##### Class 9 - Thursday February 14
 * Look at Week 04 HW
+* CSS Bootstrap
+* CSS Grids
 * Sitemaps + Wireframes
 * CSS Misc
