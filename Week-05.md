@@ -41,7 +41,5 @@
 
 ##### Class 9 - Thursday February 14
 * Look at Week 04 HW
-* CSS Bootstrap
-* CSS Grids
 * Sitemaps + Wireframes
 * CSS Misc
