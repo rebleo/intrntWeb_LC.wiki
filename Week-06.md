@@ -1,6 +1,7 @@
 ##### No Class - Monday February 18
-##### Class 10 - Tuesday February 19
 
+##### Resources:
+##### HW:
 
 ***
 
