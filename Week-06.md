@@ -1,8 +1,9 @@
 ##### No Class - Monday February 18
 
 ##### Resources:
-* Will post soon.
+
 ##### HW:
+* 
 
 ***
 
