@@ -8,5 +8,5 @@
 
 ##### Class 11 - Thursday February 21
 * Discuss Animation Assignments
-* Discuss web 2.0 reading
+* Discuss Web 2.0 
 * Intro to JavaScript 
