@@ -4,3 +4,4 @@
 ***
 
 ##### Class 13 - Thursday February 28
+* Midterm Concept, Sitemaps + Wireframes Due
