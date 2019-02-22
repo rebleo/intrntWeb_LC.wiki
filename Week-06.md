@@ -10,3 +10,6 @@
 * Discuss Web 2.0 
 * Intro to JavaScript 
 * Intro to Midterm
+
+##### HW
+Create a site concept, site map + wireframes for the different layout of your midterm project. Create a webpage that acts as a project proposal - explains your site  + including maps + wireframes.  Post a link to the wiki before 12 noon  Thursday February 28.
