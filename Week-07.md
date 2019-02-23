@@ -14,6 +14,7 @@
   * [Nan](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NaN)
   * [Math class](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
   * [Infinity](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Infinity)
+* [Truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) + [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy)
 ***
 
 ##### Class 13 - Thursday February 28
