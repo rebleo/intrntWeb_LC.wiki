@@ -4,7 +4,8 @@
 
 ##### Resources
 * [Intro JS Notes](https://github.com/rebleo/intrntWeb_LC/blob/master/week06/week06.pdf)
-* VAriables
+* [JS Objects](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects)
+* Variables
   * [var](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var)
   * [let](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let)
   * [const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)
