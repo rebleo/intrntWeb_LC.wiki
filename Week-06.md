@@ -10,8 +10,8 @@
   * [let](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let)
   * [const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)
 * [Array](https://developer.mozilla.org/en-US/docs/Glossary/array)
-  * [Array.Splice](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice?v=example)
-  * [Array.Push](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
+  * [.splice](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice?v=example)
+  * [.push](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
 
 ##### Class 11 - Thursday February 21
 * Discuss Animation Assignments
