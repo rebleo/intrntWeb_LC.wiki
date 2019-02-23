@@ -12,6 +12,7 @@
 * [Array](https://developer.mozilla.org/en-US/docs/Glossary/array)
   * [.splice](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice?v=example)
   * [.push](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
+* [String Styling](https://google.github.io/styleguide/jsguide.html#features-strings-use-single-quotes)
 
 ##### Class 11 - Thursday February 21
 * Discuss Animation Assignments
