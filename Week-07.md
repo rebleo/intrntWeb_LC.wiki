@@ -17,6 +17,7 @@
   * [Infinity](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Infinity)
 * [Truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) + [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy)
 * [Query Selector](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector)
+* [classList](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList)
 ***
 
 ##### Class 13 - Thursday February 28
