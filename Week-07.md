@@ -1,4 +1,8 @@
 ##### Class 12 - Monday February 25
+* JS - More on var, let, const
+* Data types + eqaulity
+* JS Objects
+* JS Events
 
 #### Resources:
 * [Defer](https://caniuse.com/#search=defer)
