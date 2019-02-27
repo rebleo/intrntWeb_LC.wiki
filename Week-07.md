@@ -32,3 +32,4 @@
 ##### Midterm Concepts
 * [Andrew's Proposal](https://storm.cis.fordham.edu/~abibire/midtermproposal.html)
 * [Tyler's Proposal](https://storm.cis.fordham.edu/~tpriestap/)
+* [Yihan's Proposal](https://storm.cis.fordham.edu/~yzhao105/midterm/)
