@@ -30,4 +30,4 @@
 * Midterm Concept, Sitemaps + Wireframes Due
 
 ##### Midterm Concepts
-* 
+* [Andrew's Proposal](https://storm.cis.fordham.edu/~abibire/midtermproposal.html)
