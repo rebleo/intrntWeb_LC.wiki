@@ -49,3 +49,4 @@
 * [Conway's Proposal](https://storm.cis.fordham.edu/~conwaywang/midtermproposal/)
 * [Matthew's Proposal](https://storm.cis.fordham.edu/~msullivan138/homepage/midtermProposal/)
 * [Elle's Proposal](https://storm.cis.fordham.edu/~zcui7/WEB/Midterm/)
+* [Daisy's Proposal](https://storm.cis.fordham.edu/~lyang89/internetWeb/midterm/)
