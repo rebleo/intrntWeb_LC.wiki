@@ -44,3 +44,4 @@
 * [Mike's Proposal](https://storm.cis.fordham.edu/~mkeenan17/IWP/Midterm/)
 * [Jia's Proposal](https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/Week6/)
 * [Cecil's Proposal](https://storm.cis.fordham.edu/~chammett/midterm/mid.html)
+* [Justin's Proposal](https://storm.cis.fordham.edu/~jandrada/html/midtermProposal.html)
