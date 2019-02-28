@@ -56,3 +56,4 @@
 * [Josh's Midterm](https://storm.cis.fordham.edu/~jchoi83/iwp/pages/midterm.html)
 * [Nevien's Proposal](https://storm.cis.fordham.edu/~nshehadeh/internetWeb/week6.html)
 * [John's Proposal](https://storm.cis.fordham.edu/~jhensley1/home/homework5/week6.html)
+* [Guangning Yang's Proposal](https://storm.cis.fordham.edu/~gyang11/CISC3300/week5/)
