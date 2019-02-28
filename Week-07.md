@@ -46,3 +46,5 @@
 * [Cecil's Proposal](https://storm.cis.fordham.edu/~chammett/midterm/mid.html)
 * [Liz's Proposal](https://storm.cis.fordham.edu/~emessina/week06/index.html)
 * [Justin's Proposal](https://storm.cis.fordham.edu/~jandrada/html/midtermProposal.html)
+* [Conway's Proposal]
+(https://storm.cis.fordham.edu/~conwaywang/midtermproposal/)
