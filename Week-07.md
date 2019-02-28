@@ -55,3 +55,4 @@
 * [Saad's Midterm](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Midterm/)
 * [Josh's Midterm](https://storm.cis.fordham.edu/~jchoi83/iwp/pages/midterm.html)
 * [Nevien's Proposal] (https://storm.cis.fordham.edu/~nshehadeh/internetWeb/week6.html)
+* [John's proposal] (https://storm.cis.fordham.edu/~jhensley1/home/homework5/week6.html)
