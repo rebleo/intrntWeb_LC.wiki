@@ -1,4 +1,4 @@
-##### Class 12 - Monday February 25
+[Guangning Yang's Proposal](https://storm.cis.fordham.edu/~gyang11/CISC3300/week5/)##### Class 12 - Monday February 25
 * JS - More on var, let, const
 * Data types + eqaulity
 * JS Objects
@@ -55,3 +55,4 @@
 * [Saad's Midterm](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Midterm/)
 * [Josh's Midterm](https://storm.cis.fordham.edu/~jchoi83/iwp/pages/midterm.html)
 * [Nevien's Proposal](https://storm.cis.fordham.edu/~nshehadeh/internetWeb/week6.html)
+[Guangning Yang's Proposal](https://storm.cis.fordham.edu/~gyang11/CISC3300/week5/)
