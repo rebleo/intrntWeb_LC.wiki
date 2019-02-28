@@ -40,3 +40,4 @@
 * [Nina's Proposal](https://storm.cis.fordham.edu/~nhudak3/InternetWeb/week6.html)
 * [Ben's Proposal](https://storm.cis.fordham.edu/~bvecchio1/proposal/)
 * [Shormie's Proposal](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/Week6/index.html)
+* [Oscar's Proposal](https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Midterm%20Proposal/)
