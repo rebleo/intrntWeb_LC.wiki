@@ -20,8 +20,12 @@
   * [Math class](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
   * [Infinity](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Infinity)
 * [Truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) + [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy)
-* [Event Reference](https://developer.mozilla.org/en-US/docs/Web/Events)
+* [JS Event Reference](https://developer.mozilla.org/en-US/docs/Web/Events)
 * [Query Selector](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector)
+* [querySelectorAll](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorall)
+* [getElementById](https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementById)
+* [addEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
+* [removeEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/removeEventListener)
 * [classList](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList)
 * [For ... in](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...in)
 ***
