@@ -53,6 +53,7 @@ No class - MLK Day.
 * Julian Bayram: http://storm.cis.fordham.edu/~jbayram/web_programming/week01/index.html
 * Matthew Sullivan: [1-24](https://storm.cis.fordham.edu/~msullivan138/homepage/1-24/)
 * Elle Cui: http://storm.cis.fordham.edu/~zcui7/WEB/Week1/
+* [Guangning Yang](https://storm.cis.fordham.edu/~gyang11/CISC3300/week1/)
 
 ###### Assignment:
 * For Monday:
