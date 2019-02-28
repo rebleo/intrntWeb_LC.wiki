@@ -50,3 +50,4 @@
 * [Matthew's Proposal](https://storm.cis.fordham.edu/~msullivan138/homepage/midtermProposal/)
 * [Elle's Proposal](https://storm.cis.fordham.edu/~zcui7/WEB/Midterm/)
 * [Daisy's Proposal](https://storm.cis.fordham.edu/~lyang89/internetWeb/midterm/)
+* [Julian's Proposal] (https://storm.cis.fordham.edu/~jbayram/web_programming/week06/index.html)
