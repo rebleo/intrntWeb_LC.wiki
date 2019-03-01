@@ -19,6 +19,21 @@ Midterm Project User Testing
   * John
 
 ***
-
 ##### Class 15 - Thursday March 7
-* User Testing
+Midterm Project User Testing
+* Group 1 - 2:35 - 3:05
+  * Aram
+  * Nina
+  * Michael
+  * Alexis
+  * Liz
+  * Tyler
+  * Nevien
+* Group 2 - 3:10 - 3:40 
+  * Matthew
+  * Ben
+  * Conway
+  * Jack
+  * Daisy
+  * Yihan
+  * Jia
