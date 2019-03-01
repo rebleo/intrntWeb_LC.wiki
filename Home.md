@@ -1,5 +1,3 @@
-* Professor Leopold - [Rebecca's Neat Storm Server Site](http://storm.cis.fordham.edu/~rleopold/)
-***
 * Justin [Justin's Site](https://storm.cis.fordham.edu/~jandrada/html/home.html)
 * Saad [Saad's Website](https://storm.cis.fordham.edu/~sbaig2/CISC3300/)
 * Oscar [Oscar's Storm Site](https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/)
@@ -9,7 +7,7 @@
 * Ismum [Ismum's Site](https://storm.cis.fordham.edu/~ichowdhury4/Ismum_Chow_portfolio/)
 * Chase - [Chase's Storm Site](http://storm.cis.fordham.edu/~cowley/InternetWeb/)
 * Elle (Zixuan) - [Elle C.](http://storm.cis.fordham.edu/~zcui7/WEB)
-* Mollie
+* Mollie (https://storm.cis.fordham.edu/~mdavidson13/webprogramming/)
 * Alex - [Alex's Storm Site](https://storm.cis.fordham.edu/~etimos/)
 * Shormie -  [Shormie's Storm Site](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/)
 * Maneesh
@@ -20,7 +18,6 @@
 * Michael - [Mike's Storm Site](https://storm.cis.fordham.edu/~mkeenan17/IWP)
 * Alexis - [Alexis's Assignment Site](http://storm.cis.fordham.edu/~akim64/Assignments/)
 * Elizabeth - [Liz's Site](http://storm.cis.fordham.edu/~emessina/)
-* Steven
 * Tyler - [Tyler's Homepage](http://storm.cis.fordham.edu/~tpriestap/index.html)
 * Nevien- [Nevien's Class Page](https://storm.cis.fordham.edu/~nshehadeh/internetWeb/)
 * Matthew - [Matthew's Storm Site](https://storm.cis.fordham.edu/~msullivan138/homepage/)
