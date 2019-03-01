@@ -1,5 +1,22 @@
 ##### Class 14 - Monday March 4
-* User Testing
+Midterm Project User Testing
+* Group 1 - 2:35 - 3:05
+  * Justin
+  * Saad
+  * Oscar
+  * Julian
+  * Andrew
+  * Joshua
+  * Ismum
+* Group 2 - 3:10 - 3:40
+  * Chase
+  * Elle
+  * Mollie
+  * Alex
+  * Shormie
+  * Maneesh
+  * Cecil
+  * John
 
 ***
 
