@@ -53,6 +53,7 @@
 * [Julian's Proposal](https://storm.cis.fordham.edu/~jbayram/web_programming/week06/index.html)
 * [Chase's Proposal](https://storm.cis.fordham.edu/~cowley/InternetWeb/midterm_proposal/index.html)
 * [Saad's Midterm](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Midterm/)
+*[Ismum's Midterm) (https://storm.cis.fordham.edu/~ichowdhury4/Ismum_Chow_portfolio/html/Week07Asgn.html)
 * [Josh's Midterm](https://storm.cis.fordham.edu/~jchoi83/iwp/pages/midterm.html)
 * [Nevien's Proposal](https://storm.cis.fordham.edu/~nshehadeh/internetWeb/week6.html)
 * [John's Proposal](https://storm.cis.fordham.edu/~jhensley1/home/homework5/week6.html)
