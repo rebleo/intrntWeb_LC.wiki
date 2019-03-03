@@ -58,4 +58,4 @@
 * [Nevien's Proposal](https://storm.cis.fordham.edu/~nshehadeh/internetWeb/week6.html)
 * [John's Proposal](https://storm.cis.fordham.edu/~jhensley1/home/homework5/week6.html)
 * [Guangning Yang's Proposal](https://storm.cis.fordham.edu/~gyang11/CISC3300/week5/)
-* [Alexis's Proposal] (https://storm.cis.fordham.edu/~akim64/Assignments/weekSix.html)
+* [Alexis's Proposal](https://storm.cis.fordham.edu/~akim64/Assignments/weekSix.html)
