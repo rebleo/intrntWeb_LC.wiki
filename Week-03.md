@@ -67,4 +67,4 @@
 * Conway Wang: https://storm.cis.fordham.edu/~conwaywang/
 * Michael Keenan: https://storm.cis.fordham.edu/~mkeenan17/IWP/Week03/
 * Cecil Hammett: https://storm.cis.fordham.edu/~chammett/week_3/week_3.html
-*Guangning Yang:[https://storm.cis.fordham.edu/~gyang11/CISC3300/week2/]
+* Guangning Yang:https://storm.cis.fordham.edu/~gyang11/CISC3300/week2/
