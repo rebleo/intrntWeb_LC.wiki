@@ -23,7 +23,7 @@
 * Matthew - [Matthew's Storm Site](https://storm.cis.fordham.edu/~msullivan138/homepage/)
 * Ben - [Ben's Page](https://storm.cis.fordham.edu/~bvecchio1/)
 * Conway [Conway's Page](https://storm.cis.fordham.edu/~conwaywang/)
-* jack(Guangning)
+* jack(Guangning)[Guangning's Storm Site](https://storm.cis.fordham.edu/~gyang11/CISC3300/)
 * Daisy (Lanqing)[Daisy's Storm Site](https://storm.cis.fordham.edu/~lyang89/internetWeb/)
 * Yihan - [Yihan's Storm Site](https://storm.cis.fordham.edu/~yzhao105/hw/)
 * Jia Rui - [Jia's Simple Site](https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/)
