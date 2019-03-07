@@ -7,7 +7,6 @@
   * Andrew
   * Joshua
   * Ismum
-  * Chase
   * Elle
   * Mollie
   * Alex
@@ -20,6 +19,7 @@
 
 ##### Class 17 - Monday March 25
 * 5 Minute Midterm Presentations
+  * Chase
   * Aram
   * Nina
   * Michael
