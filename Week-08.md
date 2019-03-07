@@ -1,4 +1,6 @@
-##### Class 14 - Monday March 4
+##### Monday March 4
+❄️❄️❄️ Snow Day ❄️❄️❄️
+##### Class 14 - Thursday March 7
 Midterm Project User Testing
 * Group 1 - 2:35 - 3:05
   * Justin
@@ -18,8 +20,7 @@ Midterm Project User Testing
   * Cecil
   * John
 
-***
-##### Class 15 - Thursday March 7
+##### Class 15 - Monday March 11
 Midterm Project User Testing
 * Group 1 - 2:35 - 3:05
   * Aram
