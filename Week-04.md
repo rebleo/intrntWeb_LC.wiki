@@ -74,7 +74,7 @@ Finish the [assignment from Thursday](https://github.com/rebleo/intrntWeb_LC/wik
 * Michael Keenan: https://storm.cis.fordham.edu/~mkeenan17/IWP/Week03/
 * Joshua Choi: https://www.joshmchoi.com/wip.html
 * Justin Andrada: https://storm.cis.fordham.edu/~jandrada/html/Week04Asgn.html
-
+* Guangning Yang:https://storm.cis.fordham.edu/~gyang11/CISC3300/week3
 ##### Class 7 - Thursday February 7
 * Look at HW - Understanding Comics
 * Box Sizing + Grid Layout
