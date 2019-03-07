@@ -7,7 +7,7 @@
 * Ismum [Ismum's Site](https://storm.cis.fordham.edu/~ichowdhury4/Ismum_Chow_portfolio/)
 * Chase - [Chase's Storm Site](http://storm.cis.fordham.edu/~cowley/InternetWeb/)
 * Elle (Zixuan) - [Elle C.](http://storm.cis.fordham.edu/~zcui7/WEB)
-* Mollie (https://storm.cis.fordham.edu/~mdavidson13/webprogramming/)
+* Mollie - [Super Sick Site](https://storm.cis.fordham.edu/~mdavidson13/webprogramming/)
 * Alex - [Alex's Storm Site](https://storm.cis.fordham.edu/~etimos/)
 * Shormie -  [Shormie's Storm Site](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/)
 * Maneesh
