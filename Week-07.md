@@ -59,4 +59,4 @@
 * [John's Proposal](https://storm.cis.fordham.edu/~jhensley1/home/homework5/week6.html)
 * [Guangning Yang's Proposal](https://storm.cis.fordham.edu/~gyang11/CISC3300/week5/)
 * [Alexis's Proposal](https://storm.cis.fordham.edu/~akim64/Assignments/weekSix.html)
-* [Alex's Proposal](https://storm.cis.fordham.edu/~aetimos/week-06/index.html)
+* [Alex's Proposal](https://storm.cis.fordham.edu/~etimos/week-06/index.html)
