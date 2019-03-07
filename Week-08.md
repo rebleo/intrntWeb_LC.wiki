@@ -16,7 +16,6 @@ Midterm Project User Testing
   * Mollie
   * Alex
   * Shormie
-  * Maneesh
   * Cecil
   * John
 
