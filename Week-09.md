@@ -1,5 +1,5 @@
 ##### Class 16 - Thursday March 14
-Be sure to post a link to a PUBLIC url of your slide deck before 2pm the day of your presentation. Test your link in a browser you are not logged into! And a link to your finished midterm site by Fri March 15 at 11:59pm.
+Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of your presentation. Test your link in a browser you are not logged into! And a link to your finished midterm site by Fri March 15 at 11:59pm.
 
 * 5 Minute Midterm Presentations
   * Justin - [link to presentation]() : [link to midterm site]()
