@@ -10,7 +10,6 @@
   * Mollie
   * Alex
   * Shormie
-  * Maneesh
   * Cecil
   * John
 
@@ -19,6 +18,7 @@
 ##### Class 17 - Monday March 25
 * 5 Minute Midterm Presentations
   * Joshua
+  * Maneesh
   * Chase
   * Aram
   * Nina
