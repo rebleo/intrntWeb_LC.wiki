@@ -22,7 +22,6 @@ Midterm Project User Testing
 ##### Class 15 - Monday March 11
 Midterm Project User Testing
 * Group 1 - 2:35 - 3:05
-  * Aram
   * Nina
   * Michael
   * Alexis
@@ -37,3 +36,4 @@ Midterm Project User Testing
   * Daisy
   * Yihan
   * Jia
+  * Maneesh
