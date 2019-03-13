@@ -6,7 +6,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Saad
   * Oscar
   * Julian
-  * Andrew
+  * Andrew [link to presentation](https://docs.google.com/presentation/d/1AA-e0o7aib0lt9rZ0wGrqq4dvR_FAkySwg6hV6x9ps8/edit?usp=sharing)
   * Ismum
   * Elle
   * Mollie
