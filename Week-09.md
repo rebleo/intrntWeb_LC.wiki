@@ -10,7 +10,6 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Ismum
   * Elle
   * Mollie
-  * Alex
   * Shormie
   * Cecil
   * John
@@ -19,6 +18,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
 
 ##### Class 17 - Monday March 25
 * 5 Minute Midterm Presentations
+  * Alex
   * Joshua
   * Maneesh
   * Chase
