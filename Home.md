@@ -10,7 +10,7 @@
 * Mollie - [Super Sick Site](https://storm.cis.fordham.edu/~mdavidson13/webprogramming/)
 * Alex - [Alex's Storm Site](https://storm.cis.fordham.edu/~etimos/)
 * Shormie -  [Shormie's Storm Site](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/)
-* Maneesh
+* Maneesh - [Maneesh's Storm Site](https://storm.cis.fordham.edu/~mgogineni/Home/)
 * Cecil - [Cecil's Storm Site](https://storm.cis.fordham.edu/~chammett/)
 * John - [John's Storm Site](https://storm.cis.fordham.edu/~jhensley1/home/)
 * Aram
