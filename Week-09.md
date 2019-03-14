@@ -11,7 +11,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Elle [Presentation](https://storm.cis.fordham.edu/~zcui7/WEB/Midterm/ppt.html) : [Site](https://storm.cis.fordham.edu/~zcui7/WEB/Midterm)
   * Mollie
   * Shormie - [Presentation](https://docs.google.com/presentation/d/1Gf6AMnWh4XhEu3pCU4AbnPBJBiuWmu-gIhQRUfO903A/edit?usp=sharing)
-  * Cecil - [Presentation](https://drive.google.com/file/d/1wYStKhFivj1ZPrvBFUz3cqtkBCDRIB9l/view?usp=sharing)
+  * Cecil - [Presentation](https://drive.google.com/file/d/1wYStKhFivj1ZPrvBFUz3cqtkBCDRIB9l/view?usp=sharing)[Site](https://storm.cis.fordham.edu/~chammett/midterm/planet.html)
   * John
 
 ***
