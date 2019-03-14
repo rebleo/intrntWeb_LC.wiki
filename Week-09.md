@@ -7,7 +7,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Oscar [Presentation](https://docs.google.com/presentation/d/18ymaoVgzkYtMBCYcTCzqY4QKHunCIMoyApFIZDZqQfc/edit?usp=sharing)
   * Julian
   * Andrew [link to presentation](https://docs.google.com/presentation/d/1AA-e0o7aib0lt9rZ0wGrqq4dvR_FAkySwg6hV6x9ps8/edit?usp=sharing)
-  * Ismum
+  * Ismum [Presentation] (https://docs.google.com/presentation/d/1_ZwWHmqgnDzoC0qYDpj6dc_HZSkTrTtfwYmGHioRrOk/edit?usp=sharing
   * Elle [Presentation](https://storm.cis.fordham.edu/~zcui7/WEB/Midterm/ppt.html) : [Site](https://storm.cis.fordham.edu/~zcui7/WEB/Midterm)
   * Mollie
   * Shormie - [Presentation](https://docs.google.com/presentation/d/1Gf6AMnWh4XhEu3pCU4AbnPBJBiuWmu-gIhQRUfO903A/edit?usp=sharing)
