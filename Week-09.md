@@ -10,7 +10,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Ismum
   * Elle
   * Mollie
-  * Shormie
+  * Shormie - [Presentation](https://docs.google.com/presentation/d/1Gf6AMnWh4XhEu3pCU4AbnPBJBiuWmu-gIhQRUfO903A/edit?usp=sharing)
   * Cecil
   * John
 
