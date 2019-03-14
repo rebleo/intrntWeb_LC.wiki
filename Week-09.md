@@ -35,5 +35,5 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Conway
   * Jack
   * Daisy
-  * Yihan  [Presentation] : [Site](https://storm.cis.fordham.edu/~yzhao105/midproj/)
+  * Yihan  [Presentation] () : [Site](https://storm.cis.fordham.edu/~yzhao105/midproj/)
   * Jia
