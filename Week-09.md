@@ -10,7 +10,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Ismum [Presentation](https://docs.google.com/presentation/d/1_ZwWHmqgnDzoC0qYDpj6dc_HZSkTrTtfwYmGHioRrOk/edit?usp=sharing)
 : [site](https://glacial-spire-57587.herokuapp.com/?fbclid=IwAR2ztkyeNKxJuVCBXeXrN6iOgjV5xgxPG1vn20ncMDyKvk9cKN2o-NUOvTs) 
   * Elle [Presentation](https://storm.cis.fordham.edu/~zcui7/WEB/Midterm/ppt.html) : [Site](https://storm.cis.fordham.edu/~zcui7/WEB/Midterm)
-  * Mollie [Slides] (https://docs.google.com/presentation/d/1r0iL2HtxIAUDGxkZgi_mwrnSI752hlpEquIQCErEEag/edit#slide=id.g522c86657b_0_0)
+  * Mollie [Slides]- (https://docs.google.com/presentation/d/1r0iL2HtxIAUDGxkZgi_mwrnSI752hlpEquIQCErEEag/edit#slide=id.g522c86657b_0_0)
   * Shormie - [Presentation](https://docs.google.com/presentation/d/1Gf6AMnWh4XhEu3pCU4AbnPBJBiuWmu-gIhQRUfO903A/edit?usp=sharing)
   * Cecil - [Presentation](https://drive.google.com/file/d/1wYStKhFivj1ZPrvBFUz3cqtkBCDRIB9l/view?usp=sharing) :[Site](https://storm.cis.fordham.edu/~chammett/midterm/planet.html)
   * John - [Presentation](https://storm.cis.fordham.edu/~jhensley1/home/presentation/pres.html)
