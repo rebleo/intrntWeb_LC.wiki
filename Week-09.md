@@ -30,7 +30,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Alexis
   * Liz
   * Tyler - [Site](https://storm.cis.fordham.edu/~tpriestap/Assignments/Midterm/midterm1.html)
-  * Nevien- [Site] (file:///Users/Nevienshehadeh/Desktop/index.html)
+  * Nevien- 
   * Matthew
   * Ben - [site](https://storm.cis.fordham.edu/~bvecchio1/midterm/)
   * Conway
