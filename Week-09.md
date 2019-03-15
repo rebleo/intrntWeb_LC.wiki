@@ -25,7 +25,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Maneesh
   * Chase
   * Aram
-  * Nina
+  * Nina - [Site](https://storm.cis.fordham.edu/~nhudak3/Midterm/index.html)
   * Michael
   * Alexis
   * Liz
