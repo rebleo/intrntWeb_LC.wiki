@@ -2,7 +2,7 @@
 Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of your presentation. Test your link in a browser you are not logged into! And a link to your finished midterm site by Friday March 15 at 11:59pm.
 ##### Class 16 - Thursday March 14
 * 5 Minute Midterm Presentations
-  * Justin - [Presentation](https://docs.google.com/presentation/d/1KHlZvCR2vZnS4sR6Hrul9XfgX8kKTAr8iJYKdwYaS-Y/edit?usp=sharing) : [link to midterm site]()
+  * Justin - [Presentation](https://docs.google.com/presentation/d/1KHlZvCR2vZnS4sR6Hrul9XfgX8kKTAr8iJYKdwYaS-Y/edit?usp=sharing) : [link to midterm site](https://storm.cis.fordham.edu/~jandrada/midterm/startPage.html)
   * Saad [Presentation](https://drive.google.com/file/d/1iPFWTkkrO93NcO7VFkv_DtR0fRXCOmgs/view?usp=sharing)
   * Oscar [Presentation](https://docs.google.com/presentation/d/18ymaoVgzkYtMBCYcTCzqY4QKHunCIMoyApFIZDZqQfc/edit?usp=sharing)
   * Julian [Presentation](https://storm.cis.fordham.edu/~jbayram/Slidedeck/Portfolio.pdf)
