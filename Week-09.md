@@ -31,7 +31,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Tyler
   * Nevien
   * Matthew
-  * Ben
+  * Ben - [site](https://storm.cis.fordham.edu/~bvecchio1/midterm/)
   * Conway
   * Jack
   * Daisy
