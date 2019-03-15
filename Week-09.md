@@ -26,7 +26,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Chase
   * Aram
   * Nina - [Site](https://storm.cis.fordham.edu/~nhudak3/Midterm/index.html)
-  * Michael
+  * Michael - [Site](https://storm.cis.fordham.edu/~mkeenan17/IWP/Midterm_Project/)
   * Alexis
   * Liz
   * Tyler - [Site](https://storm.cis.fordham.edu/~tpriestap/Assignments/Midterm/midterm1.html)
