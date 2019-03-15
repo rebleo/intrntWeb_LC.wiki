@@ -3,7 +3,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
 ##### Class 16 - Thursday March 14
 * 5 Minute Midterm Presentations
   * Justin - [Presentation](https://docs.google.com/presentation/d/1KHlZvCR2vZnS4sR6Hrul9XfgX8kKTAr8iJYKdwYaS-Y/edit?usp=sharing) : [link to midterm site](https://storm.cis.fordham.edu/~jandrada/midterm/startPage.html)
-  * Saad [Presentation](https://drive.google.com/file/d/1iPFWTkkrO93NcO7VFkv_DtR0fRXCOmgs/view?usp=sharing)
+  * Saad [Presentation](https://drive.google.com/file/d/1iPFWTkkrO93NcO7VFkv_DtR0fRXCOmgs/view?usp=sharing) [Website](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Midterm/)
   * Oscar [Presentation](https://docs.google.com/presentation/d/18ymaoVgzkYtMBCYcTCzqY4QKHunCIMoyApFIZDZqQfc/edit?usp=sharing)
   * Julian [Presentation](https://storm.cis.fordham.edu/~jbayram/Slidedeck/Portfolio.pdf)
   * Andrew [link to presentation](https://docs.google.com/presentation/d/1AA-e0o7aib0lt9rZ0wGrqq4dvR_FAkySwg6hV6x9ps8/edit?usp=sharing)
