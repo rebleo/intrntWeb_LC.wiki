@@ -29,7 +29,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Michael
   * Alexis
   * Liz
-  * Tyler
+  * Tyler - [Site](https://storm.cis.fordham.edu/~tpriestap/Assignments/Midterm/midterm1.html)
   * Nevien
   * Matthew
   * Ben - [site](https://storm.cis.fordham.edu/~bvecchio1/midterm/)
