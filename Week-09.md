@@ -9,7 +9,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Julian [Presentation](https://storm.cis.fordham.edu/~jbayram/Slidedeck/Portfolio.pdf)
   * Andrew [link to presentation](https://docs.google.com/presentation/d/1AA-e0o7aib0lt9rZ0wGrqq4dvR_FAkySwg6hV6x9ps8/edit?usp=sharing) : [site](https://storm.cis.fordham.edu/~abibire/midterm/index.html)
   * Ismum [Presentation](https://docs.google.com/presentation/d/1_ZwWHmqgnDzoC0qYDpj6dc_HZSkTrTtfwYmGHioRrOk/edit?usp=sharing)
-: [site](https://glacial-spire-57587.herokuapp.com/?fbclid=IwAR2ztkyeNKxJuVCBXeXrN6iOgjV5xgxPG1vn20ncMDyKvk9cKN2o-NUOvTs) 
+: [site](https://ismumchow-woof.herokuapp.com/)
   * Elle [Presentation](https://storm.cis.fordham.edu/~zcui7/WEB/Midterm/ppt.html) : [Site](https://storm.cis.fordham.edu/~zcui7/WEB/Midterm)
   * Mollie (https://docs.google.com/presentation/d/1r0iL2HtxIAUDGxkZgi_mwrnSI752hlpEquIQCErEEag/edit#slide=id.g522c86657b_0_0)
   * Shormie - [Presentation](https://docs.google.com/presentation/d/1Gf6AMnWh4XhEu3pCU4AbnPBJBiuWmu-gIhQRUfO903A/edit?usp=sharing)
