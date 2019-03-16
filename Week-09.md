@@ -6,7 +6,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Saad [Presentation](https://drive.google.com/file/d/1iPFWTkkrO93NcO7VFkv_DtR0fRXCOmgs/view?usp=sharing) : 
  [Website](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Midterm/)
   * Oscar [Presentation](https://docs.google.com/presentation/d/18ymaoVgzkYtMBCYcTCzqY4QKHunCIMoyApFIZDZqQfc/edit?usp=sharing)
-  * Julian [Presentation](https://storm.cis.fordham.edu/~jbayram/Slidedeck/Portfolio.pdf) : [Site] (https://storm.cis.fordham.edu/~jbayram/WebProgrammingMidterm/index.html)
+  * Julian [Presentation](https://storm.cis.fordham.edu/~jbayram/Slidedeck/Portfolio.pdf) : [Site](https://storm.cis.fordham.edu/~jbayram/WebProgrammingMidterm/index.html)
   * Andrew [link to presentation](https://docs.google.com/presentation/d/1AA-e0o7aib0lt9rZ0wGrqq4dvR_FAkySwg6hV6x9ps8/edit?usp=sharing) : [site](https://storm.cis.fordham.edu/~abibire/midterm/index.html)
   * Ismum [Presentation](https://docs.google.com/presentation/d/1_ZwWHmqgnDzoC0qYDpj6dc_HZSkTrTtfwYmGHioRrOk/edit?usp=sharing)
 : [site](https://ismumchow-woof.herokuapp.com/)
