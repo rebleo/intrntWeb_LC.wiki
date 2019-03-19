@@ -31,7 +31,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Liz - [Site](https://storm.cis.fordham.edu/~emessina/midterm/)
   * Tyler - [Site](https://storm.cis.fordham.edu/~tpriestap/Assignments/Midterm/midterm1.html)
   * Nevien- [Site](https://storm.cis.fordham.edu/~nshehadeh/Midterm/)
-  * Matthew
+  * Matthew - [Site](https://storm.cis.fordham.edu/~msullivan138/midterm/)
   * Ben - [site](https://storm.cis.fordham.edu/~bvecchio1/midterm/)
   * Conway [site](https://storm.cis.fordham.edu/~conwaywang/midterm/)
   * Jack-[Site](https://storm.cis.fordham.edu/~gyang11/CISC3300/Midterm)
