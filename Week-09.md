@@ -36,5 +36,5 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Conway [site](https://storm.cis.fordham.edu/~conwaywang/midterm/)
   * Jack-[Site](https://storm.cis.fordham.edu/~gyang11/CISC3300/Midterm)
   * Daisy - [Site](https://storm.cis.fordham.edu/~lyang89/internetWeb/midterm/)
-  * Yihan - [Presentation]() : [Site](https://storm.cis.fordham.edu/~yzhao105/midproj/)
+  * Yihan - [Presentation](https://storm.cis.fordham.edu/~yzhao105/midproj/midterm-present.pdf) : [Site](https://storm.cis.fordham.edu/~yzhao105/midproj/)
   * Jia
