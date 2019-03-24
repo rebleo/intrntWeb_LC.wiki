@@ -13,8 +13,8 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Elle [Presentation](https://storm.cis.fordham.edu/~zcui7/WEB/Midterm/ppt.html) : [Site](https://storm.cis.fordham.edu/~zcui7/WEB/Midterm)
   * Mollie (https://docs.google.com/presentation/d/1r0iL2HtxIAUDGxkZgi_mwrnSI752hlpEquIQCErEEag/edit#slide=id.g522c86657b_0_0)
   * Shormie - [Presentation](https://docs.google.com/presentation/d/1Gf6AMnWh4XhEu3pCU4AbnPBJBiuWmu-gIhQRUfO903A/edit?usp=sharing) : [Site](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/Midterm/)
-  * Cecil - [Presentation](https://drive.google.com/file/d/1wYStKhFivj1ZPrvBFUz3cqtkBCDRIB9l/view?usp=sharing) :
-  * John - [Presentation](https://storm.cis.fordham.edu/~jhensley1/home/presentation/pres.html)
+  * Cecil - [Presentation](https://drive.google.com/file/d/1wYStKhFivj1ZPrvBFUz3cqtkBCDRIB9l/view?usp=sharing) :[Site](https://storm.cis.fordham.edu/~chammett/midterm/planet.html)
+ * John - [Presentation](https://storm.cis.fordham.edu/~jhensley1/home/presentation/pres.html)
 
 ***
 
