@@ -23,7 +23,6 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Alex - [Site](https://storm.cis.fordham.edu/~etimos/midterm/tree.html)::[Presentation](https://docs.google.com/presentation/d/1J-LEdz1G35W4ohvyldsICe1xtmMeVkBg_1_TvtAWb6c/edit?usp=sharing)
   * Joshua
   * Chase - [Presentation](https://storm.cis.fordham.edu/~cowley/InternetWeb/midterm/present.pdf)::[Site](https://storm.cis.fordham.edu/~cowley/InternetWeb/midterm/index.html)
-  * Aram
   * Nina - [Presentation](https://storm.cis.fordham.edu/~nhudak3/InternetWeb/presentation/week7.html) : [Site](https://storm.cis.fordham.edu/~nhudak3/Midterm/index.html)
   * Michael - [Presentation](https://docs.google.com/presentation/d/1Z43IfCe4VFlNERsxUWLpZCaQlZ4yRM-D7aQgWRDgbak/edit#slide=id.gc6f80d1ff_0_0) : [Site](https://storm.cis.fordham.edu/~mkeenan17/IWP/Midterm_Project/)
   * Alexis - [Presentation](https://docs.google.com/presentation/d/11YiXBHmcyOyJxWvNGvoze7ZpR4jDO_b-fdJg7BPF3dg/edit?usp=sharing)::[Site](https://storm.cis.fordham.edu/~akim64/Midterm/index.html)
