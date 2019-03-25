@@ -31,7 +31,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Nevien- [Presentation](https://docs.google.com/presentation/d/e/2PACX-1vQlwVTDe6HjEBYxzw8aedimQaqqPGZ2cpoYASwajSpPRVsvZOOxSJFZlRrffwQrJmtKQgVQ730Olfju/pub?start=false&loop=false&delayms=3000):[Site](https://storm.cis.fordham.edu/~nshehadeh/Midterm/)
   * Matthew - [Site](https://storm.cis.fordham.edu/~msullivan138/midterm/) | [Presentation](https://docs.google.com/presentation/d/1wEHfKOw2zJvnxYM6Y2D5EmlUEkWNvrNN-zrDqYEuDwo/edit#slide=id.p)
   * Ben - [Presentation](https://docs.google.com/presentation/d/1YM5fDw1Bk9nrB7e9kg8NJXnCJjeoAFD8GbBjrjuMvrE/edit?usp=sharing) - [site](https://storm.cis.fordham.edu/~bvecchio1/midterm/)
-  * Conway [site](https://storm.cis.fordham.edu/~conwaywang/midterm/)
+  * Conway [site](https://storm.cis.fordham.edu/~conwaywang/midterm/) [presentation](https://docs.google.com/presentation/d/1rGZF0h1tjEDg8jhrKg-OrsHJIKlaAqFhvyq8-Z-gX3o/edit?usp=sharing)
   * Jack-[Site](https://storm.cis.fordham.edu/~gyang11/CISC3300/Midterm)-[Presentation](https://docs.google.com/presentation/d/1YApLirXssgLpzRPVabPS6LyNNIGdrbkgYT1GfFMVfow/edit#slide=id.p)
   * Daisy - [presentation](https://docs.google.com/presentation/d/1OVzZ1g32VDgAN4SVDNJX31O2E9v8RjJxTikVK6P53AM/edit?usp=sharing):[Site](https://storm.cis.fordham.edu/~lyang89/internetWeb/midterm/)
   * Yihan - [Presentation](https://storm.cis.fordham.edu/~yzhao105/midproj/midterm-present.pdf) : [Site](https://storm.cis.fordham.edu/~yzhao105/midproj/)
