@@ -22,7 +22,6 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
 * 5 Minute Midterm Presentations
   * Alex - [Site](https://storm.cis.fordham.edu/~etimos/midterm/tree.html)
   * Joshua
-  * Maneesh
   * Chase - [Presentation](https://storm.cis.fordham.edu/~cowley/InternetWeb/midterm/present.pdf)::[Site](https://storm.cis.fordham.edu/~cowley/InternetWeb/midterm/index.html)
   * Aram
   * Nina - [Presentation](https://storm.cis.fordham.edu/~nhudak3/InternetWeb/presentation/week7.html) : [Site](https://storm.cis.fordham.edu/~nhudak3/Midterm/index.html)
@@ -36,5 +35,6 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Conway [site](https://storm.cis.fordham.edu/~conwaywang/midterm/)
   * Jack-[Site](https://storm.cis.fordham.edu/~gyang11/CISC3300/Midterm)
   * Daisy - [Site](https://storm.cis.fordham.edu/~lyang89/internetWeb/midterm/)
+  * Maneesh
   * Yihan - [Presentation](https://storm.cis.fordham.edu/~yzhao105/midproj/midterm-present.pdf) : [Site](https://storm.cis.fordham.edu/~yzhao105/midproj/)
   * Jia
