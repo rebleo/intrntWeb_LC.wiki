@@ -20,7 +20,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
 
 ##### Class 17 - Monday March 25
 * 5 Minute Midterm Presentations
-  * Alex - [Site](https://storm.cis.fordham.edu/~etimos/midterm/tree.html)
+  * Alex - [Site](https://storm.cis.fordham.edu/~etimos/midterm/tree.html)::[Presentation](https://docs.google.com/presentation/d/1J-LEdz1G35W4ohvyldsICe1xtmMeVkBg_1_TvtAWb6c/edit?usp=sharing)
   * Joshua
   * Chase - [Presentation](https://storm.cis.fordham.edu/~cowley/InternetWeb/midterm/present.pdf)::[Site](https://storm.cis.fordham.edu/~cowley/InternetWeb/midterm/index.html)
   * Aram
