@@ -11,7 +11,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Ismum [Presentation](https://docs.google.com/presentation/d/1_ZwWHmqgnDzoC0qYDpj6dc_HZSkTrTtfwYmGHioRrOk/edit?usp=sharing)
 : [site](https://ismumchow-woof.herokuapp.com/)
   * Elle [Presentation](https://storm.cis.fordham.edu/~zcui7/WEB/Midterm/ppt.html) : [Site](https://storm.cis.fordham.edu/~zcui7/WEB/Midterm)
-  * Mollie - [Presentation slides](https://docs.google.com/presentation/d/1r0iL2HtxIAUDGxkZgi_mwrnSI752hlpEquIQCErEEag/edit#slide=id.g522c86657b_0_0) : [Website link] (https://storm.cis.fordham.edu/~mdavidson13/webprogramming/week07/)
+  * Mollie - [Presentation slides](https://docs.google.com/presentation/d/1r0iL2HtxIAUDGxkZgi_mwrnSI752hlpEquIQCErEEag/edit#slide=id.g522c86657b_0_0) , [Website link](https://storm.cis.fordham.edu/~mdavidson13/webprogramming/week07/)
   * Shormie - [Presentation](https://docs.google.com/presentation/d/1Gf6AMnWh4XhEu3pCU4AbnPBJBiuWmu-gIhQRUfO903A/edit?usp=sharing) : [Site](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/Midterm/)
   * Cecil - [Presentation](https://drive.google.com/file/d/1wYStKhFivj1ZPrvBFUz3cqtkBCDRIB9l/view?usp=sharing) :[Site](https://storm.cis.fordham.edu/~chammett/midterm/planet.html)
  * John - [Presentation](https://storm.cis.fordham.edu/~jhensley1/home/presentation/pres.html)
