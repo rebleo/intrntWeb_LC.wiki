@@ -12,7 +12,7 @@
 
 
 ---
-      
-
+     
 * [Node.js](https://nodejs.org/en/)
 * [Express.js](https://expressjs.com/)
+* [Keep Node JS Running after log out](http://www.hacksparrow.com/keep-node-js-script-running-after-logging-out-from-shell.html)
