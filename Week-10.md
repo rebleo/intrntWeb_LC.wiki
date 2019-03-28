@@ -8,7 +8,8 @@
 ##### Class 19 - Thursday March 28
 * Finish Up Midterm Presentations
 * Intro to the Server Side
-* Using Node + Express to Prototype a (local) Server
+* Installing + Using Node + Express to Prototype a (local) Server
+* Express Routes
 
      
 ##### Resources:
