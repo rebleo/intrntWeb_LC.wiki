@@ -10,7 +10,6 @@
 * Intro to the Server Side
 * Using Node + Express to Prototype a (local) Server
 
----
      
 ##### Resources:
 * [Node](https://nodejs.org/en/)
