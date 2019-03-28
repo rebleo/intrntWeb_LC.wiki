@@ -33,7 +33,7 @@ Be sure to post a link to a PUBLIC url of your slide deck before 12pm the day of
   * Ben - [Presentation](https://docs.google.com/presentation/d/1YM5fDw1Bk9nrB7e9kg8NJXnCJjeoAFD8GbBjrjuMvrE/edit?usp=sharing) - [site](https://storm.cis.fordham.edu/~bvecchio1/midterm/)
   * Conway [site](https://storm.cis.fordham.edu/~conwaywang/midterm/) [presentation](https://docs.google.com/presentation/d/1rGZF0h1tjEDg8jhrKg-OrsHJIKlaAqFhvyq8-Z-gX3o/edit?usp=sharing)
   * Jack-[Site](https://storm.cis.fordham.edu/~gyang11/CISC3300/Midterm)-[Presentation](https://docs.google.com/presentation/d/1YApLirXssgLpzRPVabPS6LyNNIGdrbkgYT1GfFMVfow/edit#slide=id.p)
-  * Daisy - [presentation](https://drive.google.com/file/d/17MjkDdvV5Xtz5ZSwDr1CjYUwpG1qpjSx/view?usp=sharing):[Site](https://storm.cis.fordham.edu/~lyang89/internetWeb/midterm/)
+  * Daisy - [presentation](https://drive.google.com/file/d/164MokQrluQ1LGunXfXNev22hYMbtstGr/view?usp=sharing):[Site](https://storm.cis.fordham.edu/~lyang89/internetWeb/midterm/)
   * Yihan - [Presentation](https://storm.cis.fordham.edu/~yzhao105/midproj/midterm-present.pdf) : [Site](https://storm.cis.fordham.edu/~yzhao105/midproj/)
   * Maneesh - [Presentation](https://docs.google.com/presentation/d/1XToaBvV8XP3wWzzDzYg-yXeZYPfl5uPGQ454NYKzQ5M/edit?usp=sharing)
   * Jia - [Presentation](https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/midterm/intrntWebmidterm.pdf) : [Site](https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/midterm/)
