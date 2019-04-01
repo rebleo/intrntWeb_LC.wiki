@@ -13,7 +13,6 @@
 * Maneesh - [Maneesh's Storm Site](https://storm.cis.fordham.edu/~mgogineni/Home/)
 * Cecil - [Cecil's Storm Site](https://storm.cis.fordham.edu/~chammett/)
 * John - [John's Storm Site](https://storm.cis.fordham.edu/~jhensley1/home/)
-* Aram
 * Nina - https://storm.cis.fordham.edu/~nhudak3/InternetWeb/
 * Michael - [Mike's Storm Site](https://storm.cis.fordham.edu/~mkeenan17/IWP)
 * Alexis - [Alexis's Assignment Site](http://storm.cis.fordham.edu/~akim64/Assignments/)
