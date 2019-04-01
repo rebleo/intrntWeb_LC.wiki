@@ -4,6 +4,7 @@
 
 ##### Resources:
 * [Sending HTML Form Data](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Sending_and_retrieving_form_data)
+* [HTML Forms](https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Your_first_HTML_form)
 ***
 
 ##### Class 21 - Thursday April 4
