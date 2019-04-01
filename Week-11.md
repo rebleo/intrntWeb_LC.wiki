@@ -1,7 +1,7 @@
 ##### Class 20 - Monday April 1
 * How did setting up node through example code go?
 * HTML Forms
-* HTTP GET + POST
+* HTTP [GET](https://github.com/mdn/learning-area/blob/master/html/forms/sending-form-data/get-method.html) + [POST](https://github.com/mdn/learning-area/blob/master/html/forms/sending-form-data/post-method.html) Method
 
 ##### Resources:
 * [HTTP Transfer Protocol](https://developer.mozilla.org/en-US/docs/Web/HTTP)
