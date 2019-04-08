@@ -9,4 +9,6 @@
   * [Open Weather](https://openweathermap.org/)
   * [Wordnik](https://developer.wordnik.com/)
   * [Twitter](https://developer.twitter.com/en/docs.html)
+##### Assignment:
+In pairs
 ##### Class 22 - Thursday April 11
