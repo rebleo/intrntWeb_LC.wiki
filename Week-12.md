@@ -7,6 +7,8 @@ In pairs, brainstorm an idea for a simple web app that takes in user input, comm
 
 ##### Resources
 * [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)
+* Embedded JavaScript Templates - [ejs](https://ejs.co/)
+* [Express](https://expressjs.com/)
 * APIs
   * [Open Weather](https://openweathermap.org/)
   * [Wordnik](https://developer.wordnik.com/)
