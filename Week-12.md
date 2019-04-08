@@ -14,4 +14,4 @@ In pairs, brainstorm an idea for a simple web app that takes in user input, comm
 
 ##### Class 22 - Thursday April 11
 * Continue Working w/ yr Partner on Project
-* Look at + dicuss everyone's project
+* Look at + discuss everyone's project
