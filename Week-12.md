@@ -2,6 +2,8 @@
 * JavaScript Object Notation
 * Express Templates
 * Web App Exercise
+##### Assignment:
+In pairs, brainstorm an idea for a simple web app that takes in user input, communicates it to the server + then responds back to the user in some way. Using HTML forms, Express, HTTP GET +/ or POST requests + JSON data structure run your app from a local open port on your machine. You will have time in class on Thursday to continue work. Once everyone is done, we will quickly look at + user test each groups work. Then please zip your entire project folder + put on the class flash drive. 
 
 ##### Resources
 * [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)
@@ -9,6 +11,7 @@
   * [Open Weather](https://openweathermap.org/)
   * [Wordnik](https://developer.wordnik.com/)
   * [Twitter](https://developer.twitter.com/en/docs.html)
-##### Assignment:
-In pairs
+
 ##### Class 22 - Thursday April 11
+* Continue Working w/ yr Partner on Project
+* Look at + dicuss everyone's project
