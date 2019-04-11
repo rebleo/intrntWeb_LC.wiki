@@ -20,5 +20,6 @@ In pairs, brainstorm an idea for a simple web app that takes in user input, comm
 
 
 ##### Class 22 - Thursday April 11
+* More [Pair Programming](https://en.wikipedia.org/wiki/Pair_programming)
 * Continue Working w/ yr Partner on Project
 * Look at + discuss everyone's project
