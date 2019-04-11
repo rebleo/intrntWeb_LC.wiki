@@ -8,6 +8,9 @@
 * JS Libraries: 
   * [React](https://reactjs.org/) - for building user interfaces
   * [jquery](https://jquery.com/) - JS library that makes writing JS easier
+  * [Electron.js](https://electronjs.org/)
+  * [Angular](https://angular.io/)
+  * [Tensor Flow](https://www.tensorflow.org/) - Open Source Machine Learning w/ JavaScript (Original Medium Post)[https://medium.com/tensorflow/introducing-tensorflow-js-machine-learning-in-javascript-bf3eab376db]
   * [p5.js](https://p5js.org/) - creative code library (utilizes the canvas)
   * [a frame](https://aframe.io/) - for making AR + VR (built on top of three.js - utilizes the canvas)
   * [three.js](https://threejs.org/) - for making 3d graphics (utilizes the canvas)
@@ -15,9 +18,6 @@
   * [Bootstrap](https://getbootstrap.com/) - uses HTML, CSS + JS to make building websites easier
   * [Anime.js](https://animejs.com/) - animation library 
   * [AOS.js](https://michalsnik.github.io/aos/) - animate on scroll
-  * [Electron.js](https://electronjs.org/)
-  * [Angular](https://angular.io/)
-  * [Tensor Flow](https://www.tensorflow.org/) - Open Source Machine Learning w/ JavaScript (Original Medium Post)[https://medium.com/tensorflow/introducing-tensorflow-js-machine-learning-in-javascript-bf3eab376db]
 * Web Resources (serves space etc):
   * [GitHub Student Developer Pack](https://education.github.com/pack)
   * [Digital Ocean](https://www.digitalocean.com/) - easy to host + deploy node based web apps (go through github dev pack)
