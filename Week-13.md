@@ -2,9 +2,19 @@
 * Intro to final
 
 ##### Pair Programming EJS Exercise:
-* Group 1 Name
-*
-*
+* Ellexis - Elle + Alexis
+* Ace - Saad + Nevien
+* MC - Michael + Chase
+* Fellow - Guangning + Yihan
+* RH - Liz + Conway
+* Brooklyn-Networks - Ismum + Justin
+* Team 1 - John
+* Hi. - Ben + Andrew
+* The Flexers - Mollie + Jia
+* Glitter - Cecil + Tyler
+* TBD - Shormie + Matthew
+* Bear - Nina +
+* Old Town Road - Oscar + Josh
 ##### Spring Break
 ##### Resources:
 * JS Libraries: 
