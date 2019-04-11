@@ -8,7 +8,7 @@
 * JS Libraries: 
   * [React](https://reactjs.org/) - for building user interfaces
   * [jquery](https://jquery.com/) - JS library that makes writing JS easier
-  * [Electron.js](https://electronjs.org/)
+  * [Electron.js](https://electronjs.org/) - Build cross platform desktop apps with JavaScript, HTML, and CSS
   * [Angular](https://angular.io/)
   * [Tensor Flow](https://www.tensorflow.org/) - Open Source Machine Learning w/ JavaScript [Original Medium Post](https://medium.com/tensorflow/introducing-tensorflow-js-machine-learning-in-javascript-bf3eab376db)
   * [p5.js](https://p5js.org/) - creative code library (utilizes the canvas)
