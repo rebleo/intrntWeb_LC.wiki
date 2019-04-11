@@ -17,6 +17,7 @@
   * [AOS.js](https://michalsnik.github.io/aos/) - animate on scroll
   * [Electron.js](https://electronjs.org/)
   * [Angular](https://angular.io/)
+  * [Tensor Flow](https://www.tensorflow.org/) - Open Source Machine Learning w/ JavaScript
 * Web Resources (serves space etc):
   * [GitHub Student Developer Pack](https://education.github.com/pack)
   * [Digital Ocean](https://www.digitalocean.com/) - easy to host + deploy node based web apps (go through github dev pack)
