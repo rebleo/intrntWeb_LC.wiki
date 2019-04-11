@@ -5,7 +5,7 @@
 ##### Spring Break
 
 ##### Resources:
-* JS Libraries:
+* JS Libraries: 
   * [React](https://reactjs.org/) - for building user interfaces
   * [jquery](https://jquery.com/) - JS library that makes writing JS easier
   * [p5.js](https://p5js.org/) - creative code library (utilizes the canvas)
@@ -16,5 +16,6 @@
   * [Anime.js](https://animejs.com/) - animation library 
   * [AOS.js](https://michalsnik.github.io/aos/) - animate on scroll
   * [Electron.js](https://electronjs.org/)
+  * [Angular](https://angular.io/)
 
 ##### Class 25 - Thursday April 25
