@@ -15,5 +15,6 @@
   * [Bootstrap](https://getbootstrap.com/) - uses HTML, CSS + JS to make building websites easier
   * [Anime.js](https://animejs.com/) - animation library 
   * [AOS.js](https://michalsnik.github.io/aos/) - animate on scroll
+  * [Electron.js](https://electronjs.org/)
 
 ##### Class 25 - Thursday April 25
