@@ -10,7 +10,7 @@
   * [jquery](https://jquery.com/) - JS library that makes writing JS easier
   * [Electron.js](https://electronjs.org/)
   * [Angular](https://angular.io/)
-  * [Tensor Flow](https://www.tensorflow.org/) - Open Source Machine Learning w/ JavaScript (Original Medium Post)[https://medium.com/tensorflow/introducing-tensorflow-js-machine-learning-in-javascript-bf3eab376db]
+  * [Tensor Flow](https://www.tensorflow.org/) - Open Source Machine Learning w/ JavaScript [Original Medium Post](https://medium.com/tensorflow/introducing-tensorflow-js-machine-learning-in-javascript-bf3eab376db)
   * [p5.js](https://p5js.org/) - creative code library (utilizes the canvas)
   * [a frame](https://aframe.io/) - for making AR + VR (built on top of three.js - utilizes the canvas)
   * [three.js](https://threejs.org/) - for making 3d graphics (utilizes the canvas)
