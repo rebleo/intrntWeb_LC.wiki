@@ -6,7 +6,7 @@
 
 ##### Resources:
 * JS Libraries:
-  * [React]([https://reactjs.org/) - for building user interfaces
+  * [React](https://reactjs.org/) - for building user interfaces
   * [jquery](https://jquery.com/) - JS library that makes writing JS easier
   * [p5.js](https://p5js.org/) - creative code library (utilizes the canvas)
   * [a frame](https://aframe.io/) - for making AR + VR (built on top of three.js - utilizes the canvas)
