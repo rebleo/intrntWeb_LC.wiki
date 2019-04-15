@@ -9,7 +9,7 @@
 * Fellow - Guangning + Yihan
 * RH - Liz + Conway
 * Brooklyn-Networks - Ismum + Justin
-* Team 1 - John
+* Team 1 - John + Julian
 * Hi. - Ben + Andrew
 * The Flexers - Mollie + Jia
 * Glitter - Cecil + Tyler
