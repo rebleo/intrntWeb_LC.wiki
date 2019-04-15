@@ -36,5 +36,6 @@
   * [GitHub Student Developer Pack](https://education.github.com/pack)
   * [Digital Ocean](https://www.digitalocean.com/) - easy to host + deploy node based web apps (go through github dev pack)
 
+##### Assignment:
 ##### Class 25 - Thursday April 25
 * Discuss Final Project Proposals
