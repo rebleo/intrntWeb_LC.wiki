@@ -6,7 +6,7 @@
 * Ellexis - [Elle + Alexis](https://storm.cis.fordham.edu/~zcui7/Ellexis)
 * Ace - Saad + Nevien
 * MC - Michael + Chase
-* Fellow - Guangning + Yihan
+* Fellow - [Guangning + Yihan](https://storm.cis.fordham.edu/~yzhao105/hw/nodepage/fellow.zip)
 * RH - Liz + Conway
 * Brooklyn-Networks - [Ismum + Justin](https://storm.cis.fordham.edu/~jandrada/McRonalds.zip)
 * Team 1 - [John + Julian](https://storm.cis.fordham.edu/~jhensley1/home/server.zip)
