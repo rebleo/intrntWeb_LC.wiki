@@ -12,7 +12,7 @@
 * Team 1 - John + Julian
 * Hi. - [Ben + Andrew](https://storm.cis.fordham.edu/~bvecchio1/4_8_2019_exercise.zip)
 * The Flexers - Mollie + Jia
-* Glitter - Cecil + Tyler (https://storm.cis.fordham.edu/~tpriestap/Assignments/sparklesFinn/sparklesFinn.zip)
+* Glitter - [Cecil + Tyler] (https://storm.cis.fordham.edu/~tpriestap/Assignments/sparklesFinn/sparklesFinn.zip)
 * TBD - Shormie + Matthew
 * Bear - Nina +
 * Old Town Road - Oscar + Josh
