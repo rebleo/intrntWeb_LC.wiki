@@ -5,7 +5,7 @@
 ##### Pair Programming EJS Exercise:
 * Ellexis - [Elle + Alexis](https://storm.cis.fordham.edu/~zcui7/Ellexis)
 * Ace - [Saad + Nevien](https://storm.cis.fordham.edu/~sbaig2/CISC3300/JS%20Example/app-saad%20and%20nevien.zip)
-* MC - Michael + Chase
+* MC - [Michael + Chase](https://storm.cis.fordham.edu/~cowley/InternetWeb/MC.zip)
 * Fellow - [Guangning + Yihan](https://storm.cis.fordham.edu/~yzhao105/hw/nodepage/fellow.zip)
 * RH - Liz + Conway
 * Brooklyn-Networks - [Ismum + Justin](https://storm.cis.fordham.edu/~jandrada/McRonalds.zip)
