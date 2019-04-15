@@ -10,7 +10,7 @@
 * RH - Liz + Conway
 * Brooklyn-Networks - Ismum + Justin
 * Team 1 - John + Julian
-* Hi. - Ben + Andrew
+* Hi. - [Ben + Andrew](https://storm.cis.fordham.edu/~bvecchio1/4_8_2019 exercise.zip)
 * The Flexers - Mollie + Jia
 * Glitter - Cecil + Tyler
 * TBD - Shormie + Matthew
