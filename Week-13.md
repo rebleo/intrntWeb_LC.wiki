@@ -16,7 +16,8 @@
 * TBD - Shormie + Matthew
 * Bear - Nina +
 * Old Town Road - Oscar + Josh
-##### Spring Break
+##### HW:
+* Create a proposal for your final project. Create sitemaps, wireframes and do any request research into libraries or APIs you would like to explore. Create a webpage for your proposal + post it by your name [below].
 ##### Resources:
 * JS Libraries: 
   * [React](https://reactjs.org/) - for building user interfaces
