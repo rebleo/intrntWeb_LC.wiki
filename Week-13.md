@@ -3,7 +3,7 @@
 * Intro to final
 
 ##### Pair Programming EJS Exercise:
-* Ellexis - Elle + Alexis
+* Ellexis - [Elle + Alexis](https://storm.cis.fordham.edu/~zcui7/Ellexis)
 * Ace - Saad + Nevien
 * MC - Michael + Chase
 * Fellow - Guangning + Yihan
