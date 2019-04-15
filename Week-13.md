@@ -13,7 +13,7 @@
 * Hi. - [Ben + Andrew](https://storm.cis.fordham.edu/~bvecchio1/4_8_2019_exercise.zip)
 * The Flexers - Mollie + Jia
 * Glitter - [Cecil + Tyler](https://storm.cis.fordham.edu/~tpriestap/Assignments/sparklesFinn/sparklesFinn.zip)
-* TBD - Shormie + Matthew
+* TBD - [Shormie + Matthew](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/Week12/)
 * Bear - Nina +
 * Old Town Road - Oscar + Josh
 ##### HW:
