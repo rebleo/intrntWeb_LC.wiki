@@ -58,7 +58,7 @@
 * Maneesh
 * Cecil
 * John
-* Nina
+* Nina: [Final Proposal](https://storm.cis.fordham.edu/~nhudak3/InternetWeb/week8.html)
 * Michael
 * Alexis
 * Elizabeth
