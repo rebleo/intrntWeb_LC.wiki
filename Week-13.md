@@ -69,5 +69,5 @@
 * Conway
 * Guangning (Jack)
 * Lanqing (Daisy): [Final Proposal](https://storm.cis.fordham.edu/~lyang89/internetWeb/FinalProposal/)
-* Yihan
+* Yihan: [Final Proposal](https://storm.cis.fordham.edu/~yzhao105/proposal/)
 * Jia 
