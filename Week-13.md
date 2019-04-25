@@ -45,7 +45,7 @@
 ###### final project proposals
 * Justin
 * Saad
-* Oscar
+* Oscar [Final Proposal](https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Final%20Proposal/)
 * Julian
 * Andrew
 * Joshua
