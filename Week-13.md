@@ -68,6 +68,6 @@
 * Benjamin [Final Proposal](https://storm.cis.fordham.edu/~bvecchio1/final_proposal/)
 * Conway
 * Guangning (Jack)
-* Lanqing (Daisy)
+* Lanqing (Daisy)[Final Proposal](https://storm.cis.fordham.edu/~lyang89/internetWeb/FinalProposal/)
 * Yihan
 * Jia 
