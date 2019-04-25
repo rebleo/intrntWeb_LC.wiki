@@ -46,7 +46,7 @@
 * Justin
 * Saad
 * Oscar [Final Proposal](https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Final%20Proposal/)
-* Julian
+* Julian [Final Proposal] (https://storm.cis.fordham.edu/~jbayram/web_programming/finalproposal/index.html)
 * Andrew
 * Joshua
 * Ismum
