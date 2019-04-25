@@ -70,4 +70,4 @@
 * Guangning (Jack)
 * Lanqing (Daisy): [Final Proposal](https://storm.cis.fordham.edu/~lyang89/internetWeb/FinalProposal/)
 * Yihan: [Final Proposal](https://storm.cis.fordham.edu/~yzhao105/proposal/)
-* Jia 
+* Jia [Final Proposal](https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/final/Final%20Project%20Wireframes.pdf)
