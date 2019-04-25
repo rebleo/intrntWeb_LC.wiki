@@ -64,7 +64,7 @@
 * Elizabeth
 * Tyler
 * Nevien
-* Matthew
+* Matthew [Final Proposal](https://storm.cis.fordham.edu/~msullivan138/homepage/finalProposal/)
 * Benjamin [Final Proposal](https://storm.cis.fordham.edu/~bvecchio1/final_proposal/)
 * Conway
 * Guangning (Jack)
