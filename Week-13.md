@@ -51,7 +51,7 @@
 * Joshua
 * Ismum
 * Chase
-* Zixuan
+* Zixuan (Elle) [Final Proposal](https://storm.cis.fordham.edu/~zcui7/FinalProposal/)
 * Mollie
 * Alex
 * Shormie - [Final Proposal](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/Week13/index.html)
