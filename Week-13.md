@@ -54,7 +54,7 @@
 * Zixuan
 * Mollie
 * Alex
-* Shormie
+* Shormie - [Final Proposal](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/Week13/index.html)
 * Maneesh
 * Cecil
 * John
