@@ -41,6 +41,7 @@
 
 ##### Class 25 - Thursday April 25
 * Discuss Final Project Proposals
+* [The Canvas](https://github.com/rebleo/intrntWeb_LC/tree/master/week14
 
 ###### final project proposals
 * Justin
