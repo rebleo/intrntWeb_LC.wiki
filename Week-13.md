@@ -65,7 +65,7 @@
 * Tyler
 * Nevien
 * Matthew
-* Benjamin
+* Benjamin [Final Proposal](https://storm.cis.fordham.edu/~bvecchio1/final_proposal/)
 * Conway
 * Guangning (Jack)
 * Lanqing (Daisy)
