@@ -57,7 +57,7 @@
 * Alex
 * Shormie - [Final Proposal](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/Week13/index.html)
 * Maneesh
-* Cecil
+* Cecil- [Final Proposal](https://storm.cis.fordham.edu/~chammett/final/proposal.html)
 * John [Final Proposal](https://storm.cis.fordham.edu/~jhensley1/home/final/fpres.html)
 * Nina: [Final Proposal](https://storm.cis.fordham.edu/~nhudak3/InternetWeb/week8.html)
 * Michael: [Final Proposal](https://storm.cis.fordham.edu/~mkeenan17/IWP/Final_Proposal/)
