@@ -45,7 +45,7 @@
 
 ###### final project proposals
 * Justin
-* Saad [Final Proposal] (https://storm.cis.fordham.edu/~sbaig2/CISC3300/Final%20Proposal/index3.html)
+* Saad [Final Proposal]([Final Proposal](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Final%20Proposal/index3.html))
 * Oscar [Final Proposal](https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Final%20Proposal/)
 * Julian [Final Proposal](https://storm.cis.fordham.edu/~jbayram/web_programming/finalproposal/index.html)
 * Andrew
