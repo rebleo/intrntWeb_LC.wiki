@@ -51,7 +51,7 @@
 * Andrew
 * Joshua
 * Ismum
-* Chase
+* Chase [Final Proposal](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/public/proposal.html)
 * Zixuan (Elle) [Final Proposal](https://storm.cis.fordham.edu/~zcui7/FinalProposal/)
 * Mollie
 * Alex
