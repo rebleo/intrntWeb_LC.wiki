@@ -64,7 +64,7 @@
 * Alexis: [Final Proposal](https://storm.cis.fordham.edu/~akim64/Final/proposal.html)
 * Elizabeth: [Final Proposal](https://storm.cis.fordham.edu/~emessina/finalProposal/)
 * Tyler: [Final Proposal](https://storm.cis.fordham.edu/~tpriestap/Assignments/Final/Proposal/proposalIndex.html)
-* Nevien
+* Nevien: [Final Proposal] (https://storm.cis.fordham.edu/~nshehadeh/finalprop/finalproposal.html)
 * Matthew [Final Proposal](https://storm.cis.fordham.edu/~msullivan138/homepage/finalProposal/)
 * Benjamin [Final Proposal](https://storm.cis.fordham.edu/~bvecchio1/final_proposal/)
 * Conway [Final Proposal](https://storm.cis.fordham.edu/~conwaywang/finalprop/)
