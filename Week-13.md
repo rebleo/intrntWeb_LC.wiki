@@ -48,7 +48,7 @@
 * Saad [Final Proposal](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Final%20Proposal/index3.html)
 * Oscar [Final Proposal](https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Final%20Proposal/)
 * Julian [Final Proposal](https://storm.cis.fordham.edu/~jbayram/web_programming/finalproposal/index.html)
-* Andrew
+* Andrew [Final Proposal](https://docs.google.com/presentation/d/1ISOjKGYtypkcPtUEGo2S87dcYIM2UtEd3f8jwwg8WAc/edit?usp=sharing)
 * Joshua
 * Ismum [Final Proposal](https://storm.cis.fordham.edu/~ichowdhury4/Ismum_Chow_portfolio/html/Week08Asgn.html)
 * Chase [Final Proposal](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/public/proposal.html)
