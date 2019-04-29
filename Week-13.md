@@ -68,7 +68,7 @@
 * Matthew [Final Proposal](https://storm.cis.fordham.edu/~msullivan138/homepage/finalProposal/)
 * Benjamin [Final Proposal](https://storm.cis.fordham.edu/~bvecchio1/final_proposal/)
 * Conway [Final Proposal](https://storm.cis.fordham.edu/~conwaywang/finalprop/)
-* Guangning (Jack)
+* Guangning (Jack)[Final Proposal](https://storm.cis.fordham.edu/~gyang11/CISC3300/week13/)
 * Lanqing (Daisy): [Final Proposal](https://storm.cis.fordham.edu/~lyang89/internetWeb/FinalProposal/)
 * Yihan: [Final Proposal](https://storm.cis.fordham.edu/~yzhao105/proposal/)
 * Jia [Final Proposal](https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/final/Final%20Project%20Wireframes.pdf)
