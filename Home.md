@@ -1,4 +1,4 @@
-lc = ["Justin", "Saad", "Oscar",  "Julian", "Andrew"," Joshua", "Ismum", "Chase", "Zixuan", "Mollie", "Alex", "Shormie", " Maneesh", "Cecil", "John", "Nina", "Michael", "Alexis", "Elizabeth", "Tyler", "Nevien", "Matthew", "Benjamin", "Conway", "Guangning (Jack)", "Lanqing (Daisy)", "Yihan", "Jia"]
+lc = ["Justin", "Saad", "Oscar",  "Julian", "Andrew"," Joshua", "Ismum", "Chase", "Zixuan (Elle)", "Mollie", "Alex", "Shormie", " Maneesh", "Cecil", "John", "Nina", "Michael", "Alexis", "Elizabeth", "Tyler", "Nevien", "Matthew", "Benjamin", "Conway", "Guangning (Jack)", "Lanqing (Daisy)", "Yihan", "Jia"]
 * Justin [Justin's Site](https://storm.cis.fordham.edu/~jandrada/html/home.html)
 * Saad [Saad's Website](https://storm.cis.fordham.edu/~sbaig2/CISC3300/portfolio.html)
 * Oscar [Oscar's Storm Site](https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/)
