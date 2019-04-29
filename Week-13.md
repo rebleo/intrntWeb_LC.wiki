@@ -50,7 +50,7 @@
 * Julian [Final Proposal](https://storm.cis.fordham.edu/~jbayram/web_programming/finalproposal/index.html)
 * Andrew
 * Joshua
-* Ismum
+* Ismum [Final Proposal] (https://storm.cis.fordham.edu/~ichowdhury4/Ismum_Chow_portfolio/html/Week08Asgn.html)
 * Chase [Final Proposal](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/public/proposal.html)
 * Zixuan (Elle) [Final Proposal](https://storm.cis.fordham.edu/~zcui7/FinalProposal/)
 * Mollie
