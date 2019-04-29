@@ -62,7 +62,7 @@
 * Nina: [Final Proposal](https://storm.cis.fordham.edu/~nhudak3/InternetWeb/week8.html)
 * Michael: [Final Proposal](https://storm.cis.fordham.edu/~mkeenan17/IWP/Final_Proposal/)
 * Alexis: [Final Proposal](https://storm.cis.fordham.edu/~akim64/Final/proposal.html)
-* Elizabeth
+* Elizabeth: [Final Proposal](https://storm.cis.fordham.edu/~emessina/finalProposal/)
 * Tyler
 * Nevien
 * Matthew [Final Proposal](https://storm.cis.fordham.edu/~msullivan138/homepage/finalProposal/)
