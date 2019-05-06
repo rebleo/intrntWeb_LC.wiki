@@ -54,7 +54,7 @@
 * Chase [Final Proposal](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/public/proposal.html)
 * Zixuan (Elle) [Final Proposal](https://storm.cis.fordham.edu/~zcui7/FinalProposal/)
 * Mollie
-* Alex
+* Alex - [Final Proposal](https://storm.cis.fordham.edu/~etimos/FinalProject/index.html)
 * Shormie - [Final Proposal](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/Week13/index.html)
 * Maneesh
 * Cecil- [Final Proposal](https://storm.cis.fordham.edu/~chammett/final/proposal.html)
