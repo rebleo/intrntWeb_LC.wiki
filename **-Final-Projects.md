@@ -11,7 +11,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Andrew
 * Joshua
 * Ismum
-* Chase - [My Final Page](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/public/), [Final.zip](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/final.zip)
+* Chase - [My Final Page](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/public/), [Final.zip](https://storm.cis.fordham.edu/~cowley/InternetWeb/final.zip)
 * Zixuan
 * Mollie
 * Alex
