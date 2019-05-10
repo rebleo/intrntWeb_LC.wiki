@@ -4,7 +4,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 
 ##### Final Projects
 * Rebecca - [My Final Public URL](https://storm.cis.fordham.edu/~rleopold/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~rleopold/week12/) + [My Documentation](https://github.com/rebleo/intrntWeb_RH/blob/master/week14/final.pdf)
-* Justin
+* Justin [My Website](https://storm.cis.fordham.edu/~jandrada/final/), [Zip file](https://storm.cis.fordham.edu/~jandrada/proj.zip), [Documentation](https://storm.cis.fordham.edu/~jandrada/presentation/)
 * Saad
 * Oscar
 * Julian
