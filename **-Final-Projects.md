@@ -31,4 +31,4 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Guangning (Jack)
 * Lanqing (Daisy)
 * Yihan
-* Jia 
+* Jia - [My Final Public URL](https://finalproject-gtv.herokuapp.com/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/finalproject/CISC3300Final.zip) + [My Documentation](https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/finalproject/)
