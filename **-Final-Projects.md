@@ -26,7 +26,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Tyler - [My Final Public URL](https://storm.cis.fordham.edu/~tpriestap/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~tpriestap/Assignments/Final/Final.zip) + [My Documentation](https://storm.cis.fordham.edu/~tpriestap/Assignments/Essay/finalEssay.html)
 * Nevien
 * Matthew
-* Benjamin [My Final Public URL](https://storm.cis.fordham.edu/~bvecchio1/final/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~bvecchio1/final/poll.zip) + [My Documentation](https://storm.cis.fordham.edu/~bvecchio1/final/documentation/)
+* Benjamin [My Final Public URL](https://storm.cis.fordham.edu/~bvecchio1/final/), [Entire Final Project Zipped](http://storm.cis.fordham.edu/~bvecchio1/final.zip), [Downloadable Web App Zipped (link also available on homepage of final)](https://storm.cis.fordham.edu/~bvecchio1/final/poll.zip) + [My Documentation](https://storm.cis.fordham.edu/~bvecchio1/final/documentation/)
 * Conway
 * Guangning (Jack)
 * Lanqing (Daisy)
