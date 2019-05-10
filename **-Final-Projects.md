@@ -20,7 +20,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Cecil
 * John
 * Nina - [Zip File](https://storm.cis.fordham.edu/~nhudak3/final_project.zip), [Documentation](https://storm.cis.fordham.edu/~nhudak3/InternetWeb/week9.html)
-* Michael - [Final Website Link](https://storm.cis.fordham.edu/~mkeenan17/IWP/Final/F1P/),[Zip File](https://storm.cis.fordham.edu/~mkeenan17/IWP/Final/final.zip), [Blog Post](https://storm.cis.fordham.edu/~mkeenan17/IWP/Final/bpost/)
+* Michael - [Final Website Link](https://storm.cis.fordham.edu/~mkeenan17/IWP/Final/F1P/), [Zip File](https://storm.cis.fordham.edu/~mkeenan17/IWP/Final/final.zip), [Blog Post](https://storm.cis.fordham.edu/~mkeenan17/IWP/Final/bpost/)
 * Alexis
 * Elizabeth
 * Tyler - [My Final Public URL](https://storm.cis.fordham.edu/~tpriestap/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~tpriestap/Assignments/Final/Final.zip) + [My Documentation](https://storm.cis.fordham.edu/~tpriestap/Assignments/Essay/finalEssay.html)
