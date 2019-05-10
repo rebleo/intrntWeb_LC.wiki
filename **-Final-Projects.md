@@ -19,7 +19,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Maneesh
 * Cecil
 * John
-* Nina
+* Nina - [Zip File](https://storm.cis.fordham.edu/~nhudak3/final_project.zip), [Documentation](https://storm.cis.fordham.edu/~nhudak3/InternetWeb/week9.html)
 * Michael
 * Alexis
 * Elizabeth
