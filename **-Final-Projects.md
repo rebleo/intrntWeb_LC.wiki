@@ -16,7 +16,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Zixuan - [My Final Web App Zipped](https://storm.cis.fordham.edu/~zcui7/your-true-color.zip) + [My Documentation](https://github.com/storm.cis.fordham.edu/~zcui7/final)
 * Mollie
 * Alex - [Public URL](https://storm.cis.fordham.edu/~etimos/finalproject/), [Zip File](https://storm.cis.fordham.edu/~etimos/alexetimosfinalproject.zip), [Blog Post](https://storm.cis.fordham.edu/~etimos/finalproject/presentation.html)
-* Shormie - [Public URL](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/Final/viewer/index.html), Zip File, [Blog Post](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/Week15/index.html)
+* Shormie - [Public URL](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/Final/viewer/index.html), [Zip File](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/Week14/), [Blog Post](https://storm.cis.fordham.edu/~sfaruque/CISC3300-Spring2019/Week15/index.html)
 * Maneesh
 * Cecil- [Public URL](https://storm.cis.fordham.edu/~chammett/final/home.html), [Zip File](https://storm.cis.fordham.edu/~chammett/final/final.zip), [Blog Post](https://storm.cis.fordham.edu/~chammett/final/blog.html)
 * John [Public URL](https://storm.cis.fordham.edu/~jhensley1/home/finalsite/), [Zip File](https://storm.cis.fordham.edu/~jhensley1/home/finalsite.zip), [Presentation](https://storm.cis.fordham.edu/~jhensley1/home/finalpres/pres.html)
