@@ -8,7 +8,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Saad [My Final Public URL](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Final%20Project/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Final%20Project%20ZIP/CISCfinal.zip) + [My Documentation](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Final%20Project/template/blogpost.html)
 * Oscar
 * Julian
-* Andrew [My Final Page](https://storm.cis.fordham.edu/~abibire/final/), [Final.zip] (https://storm.cis.fordham.edu/~abibire/final.zip), [Blog Post] (https://storm.cis.fordham.edu/~abibire/final/blogpost.html)
+* Andrew [My Final Page](https://storm.cis.fordham.edu/~abibire/final/), [Final.zip](https://storm.cis.fordham.edu/~abibire/final.zip), [Blog Post](https://storm.cis.fordham.edu/~abibire/final/blogpost.html)
 * Joshua
 * Ismum
 * Chase - [My Final Page](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/public/), [Final.zip](https://storm.cis.fordham.edu/~cowley/InternetWeb/final.zip), [Blog Post](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/public/blog.html)
