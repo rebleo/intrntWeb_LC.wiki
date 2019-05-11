@@ -13,7 +13,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Joshua
 * Ismum
 * Chase - [My Final Page](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/public/), [Final.zip](https://storm.cis.fordham.edu/~cowley/InternetWeb/final.zip), [Blog Post](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/public/blog.html)
-* Zixuan
+* Zixuan - [My Final Web App Zipped](https://storm.cis.fordham.edu/~zcui7/your-true-color.zip) + [My Documentation](https://github.com/storm.cis.fordham.edu/~zcui7/final)
 * Mollie
 * Alex
 * Shormie
