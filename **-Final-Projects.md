@@ -8,7 +8,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Saad [My Final Public URL](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Final%20Project/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Final%20Project%20ZIP/CISCfinal.zip) + [My Documentation](https://storm.cis.fordham.edu/~sbaig2/CISC3300/Final%20Project/template/blogpost.html)
 * Oscar
 * Julian
-* Andrew
+* Andrew [My Final Page](https://storm.cis.fordham.edu/~abibire/final/), [Final.zip] (https://storm.cis.fordham.edu/~abibire/final.zip), [Blog Post] (https://storm.cis.fordham.edu/~abibire/final/blogpost.html)
 * Joshua
 * Ismum
 * Chase - [My Final Page](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/public/), [Final.zip](https://storm.cis.fordham.edu/~cowley/InternetWeb/final.zip), [Blog Post](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/public/blog.html)
@@ -29,6 +29,6 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Benjamin [My Final Public URL](https://storm.cis.fordham.edu/~bvecchio1/final/), [Entire Final Project Zipped](http://storm.cis.fordham.edu/~bvecchio1/final.zip), [Downloadable Web App Zipped (link also available on homepage of final)](https://storm.cis.fordham.edu/~bvecchio1/final/poll.zip) + [My Documentation](https://storm.cis.fordham.edu/~bvecchio1/final/documentation/)
 * Conway
 * Guangning (Jack)
-* Lanqing (Daisy)[My Final Public URL](https://storm.cis.fordham.edu/~lyang89/internetWeb/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~lyang89/internetWeb/spotify.zip) + [My Documentation](https://storm.cis.fordham.edu/~lyang89/internetWeb/Final/)
+* Lanqing (Daisy)[My Final Public URL](https://storm.cis.fordham.edu/~lyang89/internetWeb/), [My Final Web App Zipped](http://storm.cis.fordham.edu/home/students/lyang89/public_html/internetWeb/spotify.zip/) + [My Documentation](https://storm.cis.fordham.edu/~lyang89/internetWeb/Final/)
 * Yihan
 * Jia - [My Final Public URL](https://finalproject-gtv.herokuapp.com/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/finalproject/CISC3300Final.zip) + [My Documentation](https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/finalproject/)
