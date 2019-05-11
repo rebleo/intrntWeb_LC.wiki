@@ -31,5 +31,5 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Conway [My Final Public URL](http://queup3000.herokuapp.com), [My Final Web App Zipped](https://storm.cis.fordham.edu/~conwaywang/final.zip) + [My Documentation](https://storm.cis.fordham.edu/~conwaywang/finalblog)
 * Guangning (Jack)
 * Lanqing (Daisy)[My Final Public URL](https://storm.cis.fordham.edu/~lyang89/internetWeb/), [My Final Web App Zipped](http://storm.cis.fordham.edu/home/students/lyang89/public_html/internetWeb/spotify.zip/) + [My Documentation](https://storm.cis.fordham.edu/~lyang89/internetWeb/Final/)
-* Yihan - [My Final Public URL](https://storm.cis.fordham.edu/~yzhao105/final/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~yzhao105/final/final.zip) + [My Documentation](https://storm.cis.fordham.edu/~yzhao105/final/final.pdf)
+* Yihan - [My Final Public URL](https://storm.cis.fordham.edu/~yzhao105/final/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~yzhao105/final/final.zip) + [My Documentation](https://storm.cis.fordham.edu/~yzhao105/final/post/)
 * Jia - [My Final Public URL](https://finalproject-gtv.herokuapp.com/), [My Final Web App Zipped](https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/finalproject/CISC3300Final.zip) + [My Documentation](https://storm.cis.fordham.edu/~jzheng44/intrntWeb_LC/finalproject/)
