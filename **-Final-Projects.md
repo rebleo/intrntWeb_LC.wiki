@@ -19,7 +19,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Shormie
 * Maneesh
 * Cecil- [Public URL](https://storm.cis.fordham.edu/~chammett/final/home.html), [Zip File](https://storm.cis.fordham.edu/~chammett/final/final.zip), [Blog Post](https://storm.cis.fordham.edu/~chammett/final/blog.html)
-* John
+* John [Public URL](https://storm.cis.fordham.edu/~jhensley1/home/finalsite/), [Zip File](https://storm.cis.fordham.edu/~jhensley1/home/finalsite.zip), [Presentation](https://storm.cis.fordham.edu/~jhensley1/home/finalpres/pres.html)
 * Nina - [Public URL](https://storm.cis.fordham.edu/~nhudak3/final_no_back/), [Zip File](https://storm.cis.fordham.edu/~nhudak3/final_project.zip), [Documentation](https://storm.cis.fordham.edu/~nhudak3/InternetWeb/week9.html) (The public url didn't work with the back end, so I modified the code to work without the back end. Because of this, I sacrificed the post request in the public url. The full version with back end can be viewed in the zip file)
 * Michael - [Final Website Link](https://storm.cis.fordham.edu/~mkeenan17/IWP/Final/F1P/), [Zip File](https://storm.cis.fordham.edu/~mkeenan17/IWP/Final/final.zip), [Blog Post](https://storm.cis.fordham.edu/~mkeenan17/IWP/Final/bpost/)
 * Alexis
