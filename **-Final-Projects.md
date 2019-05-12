@@ -10,7 +10,7 @@ Final projects + accompanying documentation are due **Friday May 10 @ 11:59 PM**
 * Oscar [Final Project](https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Final/), [Final Project Zipped](https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Final%20Code%20Zipped/), [Documentation](https://storm.cis.fordham.edu/~obanh/InternetWebPrgm/Final_Documentation/) (unable to access mysql on storm, video in documentation showing full working version with backend)
 * Julian [Final Website](https://storm.cis.fordham.edu/~jbayram/demofinalproject/public/)
 * Andrew [My Final Page](https://storm.cis.fordham.edu/~abibire/final/), [Final.zip](https://storm.cis.fordham.edu/~abibire/final.zip), [Blog Post](https://storm.cis.fordham.edu/~abibire/final/blogpost.html) no php mysql on storm, put video in blogpost showing my working backend
-* Joshua [Final](https://github.com/HackShitUp/iwp-final-project).
+* Joshua [Final](https://github.com/HackShitUp/iwp-final-project) X [Website](https://www.github.com/hackshitup/nanolens.co).
 * Ismum [My Website](https://pik-it.herokuapp.com/), [Zip file](https://storm.cis.fordham.edu/~ichowdhury4/project-3.zip), [Documentation](https://storm.cis.fordham.edu/~ichowdhury4/Ismum_Chow_portfolio/html/blogpost.html)
 * Chase - [My Final Page](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/public/), [Final.zip](https://storm.cis.fordham.edu/~cowley/InternetWeb/final.zip), [Blog Post](https://storm.cis.fordham.edu/~cowley/InternetWeb/final/public/blog.html)
 * Zixuan - [My Final Web App Zipped](https://storm.cis.fordham.edu/~zcui7/your-true-color.zip) + [My Documentation](https://storm.cis.fordham.edu/~zcui7/final)
